@@ -9,6 +9,8 @@ dependencies = [
     "marimo>=0.25.2",
     "openpyxl>=3.1.5",
     "pandas>=3.1.1",
+    "playwright>=1.65.2",
+    "sympy>=1.14.0",
     "watchdog>=7.1.0",
 ]
 [tool.marimo.runtime]

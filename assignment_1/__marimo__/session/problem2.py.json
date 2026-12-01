@@ -1,14 +1,196 @@
 {
   "version": "1",
   "metadata": {
-    "marimo_version": "0.25.2",
-    "script_metadata_hash": null
+    "marimo_version": "0.26.0",
+    "script_metadata_hash": "3cfa2d693915005d9abf386c57452530"
   },
   "cells": [
     {
       "id": "Hbol",
+      "code_hash": "668937288ac3ddc0a76c8c401202745b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"assignment-1\">Assignment 1</h1>\n<span class=\"paragraph\">Erik Hallberg</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "7b0dba7db1436c39f75b9f26e14a6fda",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"problem-2\">Problem 2</h2>\n<h3 id=\"input-data\">Input / data</h3>\n<ul>\n<li>Land wants to decrease CO2 emissions by 20 % in 5 years</li>\n<li>Electricty demand will increase from 150 TWh/year to 160 TWh/year</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
       "code_hash": null,
       "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "74be06b4a13b5bb45f01b78dac6a4af2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"2b\">2.b</h3>\n<blockquote>\n<span class=\"paragraph\">Consider the system in five years (i.e., possibility to build new wind power and the demand is 160 TWh) and assume that a CO2 tax is introduced in Land. How high must the tax be in order to reduce the CO2 emissions by 20% compared to the existing system?</span>\n</blockquote>\n<span class=\"paragraph\">We start by studying the investment cost function for new wind =&gt; new wind is function of the electricy price.\n<img alt=\"alt\" src=\"public/invest.png\" /></span>\n<span class=\"paragraph\">The investment cost function can be written as</span>\n<marimo-tex class=\"arithmatex\">||[\n    \\text{investment cost}(x) = \\begin{cases}\n        400 + 5x &amp; 0 \\leq x \\leq 10 \\\\\n        300 + 15x &amp; 10 &lt; x \\leq 20\n    \\end{cases}.\n||]</marimo-tex><span class=\"paragraph\">We can get the generation as a function of the electricity price by adding 30 \u00a4/MWh to the investment cost and then inverting the function:</span>\n<marimo-tex class=\"arithmatex\">||[\n    G_{\\text{new wind}}(\\lambda) = \\begin{cases}\n        \\frac{1}{5} (\\lambda - 430) &amp; 430 \\leq x \\leq 480 \\\\\n         \\frac{1}{15} (\\lambda - 330 ) &amp; 480 &lt; x \\leq 630\n    \\end{cases}.\n||]</marimo-tex><span class=\"paragraph\">We know solve for the price and CO2 tax in the two price ranges: (430, 480) and (480, 630). Existing wind, Hydro and Nuclear will be running at full capacity giving us in total 130 TWh/year, which mean new solar, coal and gas will supply the remaining 30. We get following two equations for each price range:</span>\n<marimo-tex class=\"arithmatex\">||[\n  \\frac{ \\lambda  - (\\beta_{\\text{coal, min}}^C + \\beta_{\\text{coal}}^E \\tau )}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C} G_{\\text{coal, max}}+\n  \\frac{ \\lambda  - (\\beta_{\\text{gas, min}}^C + \\beta_{\\text{gas}}^E \\tau )}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^C}  G_{\\text{gas, max}} +\n  G_{\\text{new wind}}(\\lambda)\n  = 30,\n||]</marimo-tex><marimo-tex class=\"arithmatex\">||[\n\\beta_{\\text{coal}}^E  \\frac{ \\lambda  - (\\beta_{\\text{coal, min}}^C + \\beta_{\\text{coal}}^E \\tau )}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^c} G_{\\text{coal, max}}+\n\\beta_{\\text{gas}}^E  \\frac{ \\lambda  - (\\beta_{\\text{gas, min}}^C + \\beta_{\\text{gas}}^E \\tau )}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^c} G_{\\text{gas, max}} = 0.8  \\times 20000\n||]</marimo-tex></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "800b447a4b3f24dc3798fa726131a63c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"2c\">2.c</h3>\n<blockquote>\n<span class=\"paragraph\">Consider the system in five years and design a feebate system that will reduce the CO2 emissions by at least 20% compared to the existing system. Which power sources should be included in the feebate system and which CO2 fee should be paid for emissions?</span>\n</blockquote>\n<span class=\"paragraph\">To find the parameters for the feebate system we solve the following equations:</span>\n<span class=\"paragraph\">Demand and supply equation</span>\n<marimo-tex class=\"arithmatex\">||[\n\\frac{ \\lambda  - (\\beta_{\\text{gas, min}}^C + \\beta_{\\text{gas}}^E \\varphi - \\rho)}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^C} G_{\\text{gas, max}} +\n\\frac{ \\lambda  - (\\beta_{\\text{coal, min}}^C + \\beta_{\\text{coal}}^E \\varphi - \\rho)}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C} G_{\\text{coal, max}} + G_{\\text{new wind}}(\\lambda)= 30,\n||]</marimo-tex><span class=\"paragraph\">Feebate payout balance</span>\n<marimo-tex class=\"arithmatex\">||[\n    \\varphi \\big (\\beta_{\\text{gas}}^E  \\frac{ \\lambda  - (\\beta_{\\text{gas, min}}^C + \\beta_{\\text{gas}}^E \\varphi - \\rho)}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^C} G_{\\text{gas, max}}+\n    \\beta_{\\text{coal}}^E \\frac{ \\lambda  - (\\beta_{\\text{coal, min}}^C + \\beta_{\\text{coal}}^E \\varphi - \\rho)}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C}G_{\\text{coal, max}} \\big) \\\\\n    =\n    \\rho \\big (\\frac{ \\lambda  - (\\beta_{\\text{gas, min}}^C + \\beta_{\\text{gas}}^E \\varphi - \\rho)}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^C} G_{\\text{gas, max}}+\n    \\frac{ \\lambda  - (\\beta_{\\text{coal, min}}^C + \\beta_{\\text{coal}}^E \\varphi - \\rho)}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C} G_{\\text{coal, max}}\\big),\n||]</marimo-tex><span class=\"paragraph\">Emissions</span>\n<marimo-tex class=\"arithmatex\">||[\n\\beta_{\\text{coal}}^E  \\frac{ \\lambda  - (\\beta_{\\text{coal, min}}^C + \\beta_{\\text{coal}}^E \\varphi - \\rho)}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C} G_{\\text{coal, max}}+\n\\beta_{\\text{gas}}^E  \\frac{ \\lambda  - (\\beta_{\\text{gas, min}}^C + \\beta_{\\text{gas}}^E \\varphi - \\rho)}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^C} G_{\\text{gas, max}} = 0.8  \\times 20000\n||]</marimo-tex></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "856971e8ae2ea0ca0007822c89314cac",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"2d\">2.d</h3>\n<blockquote>\n<span class=\"paragraph\">Consider the system in five years and assume that Land would introduce a system of renewable\nauctions for new wind power. The accepted bids will receive a fixed electricity price for the economic life of the wind power plant. The fixed price will be equal to the bid price of the last accepted bid. The difference between the fixed price and the electricity price will be paid for/received by the Landish state. How much new wind power must be procured in the auction in order to reduce the CO2 emissions by at least 20% compared to the existing system?</span>\n</blockquote>\n<span class=\"paragraph\">We start by solving for the market electricity price by considering the emission limitation:</span>\n<marimo-tex class=\"arithmatex\">||[\n    \\beta_{\\text{coal}}^E  \\frac{ \\lambda  - \\beta_{\\text{coal, min}}^C }{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C} G_{\\text{coal, max}} = 0.8  \\times 20000\n||]</marimo-tex></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": "905a8cf975ecaeb09c39b40641a004d2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"2e\">2.e</h3>\n<blockquote>\n<span class=\"paragraph\">Consider the system in five years and assume that Land would introduce green certificates for\nwind power. Which quota should be set for the consumers in Land in order to reduce the CO2 emissions\nby at least 20% compared to the existing system. Which penalty fee must be set for consumers who do\nnot have sufficient certificates?</span>\n</blockquote>\n<span class=\"paragraph\">This can be solved by considering the values from the previous question. We know that the electricity price will be <marimo-tex class=\"arithmatex\">||(\\lambda = 380||)</marimo-tex> \u00a4/MWh and that at this price we are a deficit of 14 TWh/year, to cover this using green cerificates we do the following</span>\n<ol>\n<li>Set the green certificate quota to <marimo-tex class=\"arithmatex\">||(\\frac{10 + 14}{160} = 0.15 = 15||)</marimo-tex>% (10 TWh from the previously installed wind and 14 TWh from new wind)</li>\n<li>Set the price of the green certificate to 540 - 380 = 160 \u00a4/MWh, making the wind investments profitable.</li>\n<li>The penalty fee must be greater than 160 \u00a4/MWh.</li>\n</ol></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": "5cc67eada975537934adc0b4f0ce1f14",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"2f\">2.f</h3>\n<blockquote>\n<span class=\"paragraph\">Consider the system in five years and assume that Land would introduce eco-labelled electricity, which includes all renewable generation, nuclear power and natural gas. How large much the demand for ecolabelled electricity be in order to reduce the CO2 emissions by at least 20% compared to the existing system? How much extra much the environmentally conscious consumers be willing to pay for ecolabelled electricity compared to grey electricity?</span>\n</blockquote>\n<span class=\"paragraph\">To get the grey electricty (<marimo-tex class=\"arithmatex\">||(\\lambda_g||)</marimo-tex>) price and eco-friendly electricity (<marimo-tex class=\"arithmatex\">||(\\lambda_r||)</marimo-tex>) price we solve the following equations in the following price ranges:</span>\n<ol>\n<li><marimo-tex class=\"arithmatex\">||(\\lambda_r||)</marimo-tex> in the range (430, 480) and $\\lambda_g $ in the range (300, 400)</li>\n<li><marimo-tex class=\"arithmatex\">||(\\lambda_r||)</marimo-tex> in the range (480, 630) and $\\lambda_g $ in the range (300, 400)</li>\n</ol>\n<marimo-tex class=\"arithmatex\">||[\n  \\frac{ \\lambda_g  - \\beta_{\\text{coal, min}}^C}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C}  G_{\\text{coal, max}} +\n  \\frac{ \\lambda_r  - \\beta_{\\text{gas, min}}^C}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^C}  G_{\\text{gas, max}} +\n  G_{\\text{new wind}}(\\lambda_r)\n  = 30,\n||]</marimo-tex><marimo-tex class=\"arithmatex\">||[\n\\beta_{\\text{coal}}^E  \\frac{ \\lambda_g - \\beta_{\\text{coal, min}}^C }{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^c} G_{\\text{coal, max}}+\n\\beta_{\\text{gas}}^E  \\frac{ \\lambda_r  - \\beta_{\\text{gas, min}}^C}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^c} G_{\\text{gas, max}} = 0.8  \\times 20000,\n||]</marimo-tex></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Vxnm",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "DnEU",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ulZA",
+      "code_hash": "f313e263e9fe7260cbf13c9f5aaf17f2",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"2h\">2.h</h3>\n<blockquote>\n<span class=\"paragraph\">Which of the alternatives above would you recommend in order to reduce the CO2 emissions in\nLand?</span>\n</blockquote></span>"
+          }
+        }
+      ],
       "console": []
     }
   ]

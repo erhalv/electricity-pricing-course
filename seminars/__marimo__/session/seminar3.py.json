@@ -1,0 +1,234 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.0",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "c1b7b1d18b5ff786fb8c4d2ef4e0138a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "2591779b0916afe6dd67af356faab6e4",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "b4596430a22de03e5666ab0f24e708b3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/json": "[\"text/html:<marimo-ui-element object-id='bkHC-0' random-id='ea62c6b6-a849-e553-48c2-cfb46d433b5f'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Plant&#92;&quot;:1,&#92;&quot;Installed capacity &#91;MW&#93;&#92;&quot;:900,&#92;&quot;Availability &#91;%&#93;&#92;&quot;:95,&#92;&quot;Variable cost &#91;x/MWh&#93;&#92;&quot;:200,&#92;&quot;Area&#92;&quot;:&#92;&quot;South&#92;&quot;},{&#92;&quot;Plant&#92;&quot;:2,&#92;&quot;Installed capacity &#91;MW&#93;&#92;&quot;:800,&#92;&quot;Availability &#91;%&#93;&#92;&quot;:95,&#92;&quot;Variable cost &#91;x/MWh&#93;&#92;&quot;:220,&#92;&quot;Area&#92;&quot;:&#92;&quot;North&#92;&quot;},{&#92;&quot;Plant&#92;&quot;:3,&#92;&quot;Installed capacity &#91;MW&#93;&#92;&quot;:750,&#92;&quot;Availability &#91;%&#93;&#92;&quot;:95,&#92;&quot;Variable cost &#91;x/MWh&#93;&#92;&quot;:240,&#92;&quot;Area&#92;&quot;:&#92;&quot;North&#92;&quot;},{&#92;&quot;Plant&#92;&quot;:4,&#92;&quot;Installed capacity &#91;MW&#93;&#92;&quot;:600,&#92;&quot;Availability &#91;%&#93;&#92;&quot;:95,&#92;&quot;Variable cost &#91;x/MWh&#93;&#92;&quot;:250,&#92;&quot;Area&#92;&quot;:&#92;&quot;North&#92;&quot;},{&#92;&quot;Plant&#92;&quot;:5,&#92;&quot;Installed capacity &#91;MW&#93;&#92;&quot;:500,&#92;&quot;Availability &#91;%&#93;&#92;&quot;:95,&#92;&quot;Variable cost &#91;x/MWh&#93;&#92;&quot;:260,&#92;&quot;Area&#92;&quot;:&#92;&quot;South&#92;&quot;},{&#92;&quot;Plant&#92;&quot;:6,&#92;&quot;Installed capacity &#91;MW&#93;&#92;&quot;:400,&#92;&quot;Availability &#91;%&#93;&#92;&quot;:95,&#92;&quot;Variable cost &#91;x/MWh&#93;&#92;&quot;:280,&#92;&quot;Area&#92;&quot;:&#92;&quot;North&#92;&quot;},{&#92;&quot;Plant&#92;&quot;:7,&#92;&quot;Installed capacity &#91;MW&#93;&#92;&quot;:500,&#92;&quot;Availability &#91;%&#93;&#92;&quot;:95,&#92;&quot;Variable cost &#91;x/MWh&#93;&#92;&quot;:320,&#92;&quot;Area&#92;&quot;:&#92;&quot;North&#92;&quot;},{&#92;&quot;Plant&#92;&quot;:8,&#92;&quot;Installed capacity &#91;MW&#93;&#92;&quot;:300,&#92;&quot;Availability &#91;%&#93;&#92;&quot;:95,&#92;&quot;Variable cost &#91;x/MWh&#93;&#92;&quot;:350,&#92;&quot;Area&#92;&quot;:&#92;&quot;North&#92;&quot;},{&#92;&quot;Plant&#92;&quot;:9,&#92;&quot;Installed capacity &#91;MW&#93;&#92;&quot;:250,&#92;&quot;Availability &#91;%&#93;&#92;&quot;:95,&#92;&quot;Variable cost &#91;x/MWh&#93;&#92;&quot;:380,&#92;&quot;Area&#92;&quot;:&#92;&quot;South&#92;&quot;},{&#92;&quot;Plant&#92;&quot;:10,&#92;&quot;Installed capacity &#91;MW&#93;&#92;&quot;:200,&#92;&quot;Availability &#91;%&#93;&#92;&quot;:95,&#92;&quot;Variable cost &#91;x/MWh&#93;&#92;&quot;:420,&#92;&quot;Area&#92;&quot;:&#92;&quot;North&#92;&quot;}&#93;&quot;' data-total-rows='10' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Plant&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;,&#91;&quot;Installed capacity &#91;MW&#93;&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;,&#91;&quot;Availability &#91;%&#93;&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;,&#91;&quot;Variable cost &#91;x/MWh&#93;&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;,&#91;&quot;Area&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>\", \"text/html:<marimo-ui-element object-id='bkHC-1' random-id='7bdd97e4-ea7c-677d-602b-55a29c45a3e8'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Scenario&#92;&quot;:1,&#92;&quot;Wind power&#92;&quot;:0.308,&#92;&quot;Plant 1&#92;&quot;:0.18,&#92;&quot;Plant 2&#92;&quot;:0.654,&#92;&quot;Plant 3&#92;&quot;:0.641,&#92;&quot;Plant 4&#92;&quot;:0.56,&#92;&quot;Plant 5&#92;&quot;:0.24,&#92;&quot;Plant 6&#92;&quot;:0.134,&#92;&quot;Plant 7&#92;&quot;:0.365,&#92;&quot;Plant 8&#92;&quot;:0.271,&#92;&quot;Plant 9&#92;&quot;:0.067,&#92;&quot;Plant 10&#92;&quot;:0.556,&#92;&quot;Total load&#92;&quot;:0.227,&#92;&quot;Load distribution coefficient&#92;&quot;:0.554},{&#92;&quot;Scenario&#92;&quot;:2,&#92;&quot;Wind power&#92;&quot;:0.519,&#92;&quot;Plant 1&#92;&quot;:0.539,&#92;&quot;Plant 2&#92;&quot;:0.537,&#92;&quot;Plant 3&#92;&quot;:0.923,&#92;&quot;Plant 4&#92;&quot;:0.854,&#92;&quot;Plant 5&#92;&quot;:0.104,&#92;&quot;Plant 6&#92;&quot;:0.199,&#92;&quot;Plant 7&#92;&quot;:0.976,&#92;&quot;Plant 8&#92;&quot;:0.946,&#92;&quot;Plant 9&#92;&quot;:0.296,&#92;&quot;Plant 10&#92;&quot;:0.005,&#92;&quot;Total load&#92;&quot;:0.514,&#92;&quot;Load distribution coefficient&#92;&quot;:0.621},{&#92;&quot;Scenario&#92;&quot;:3,&#92;&quot;Wind power&#92;&quot;:0.768,&#92;&quot;Plant 1&#92;&quot;:0.283,&#92;&quot;Plant 2&#92;&quot;:0.996,&#92;&quot;Plant 3&#92;&quot;:0.889,&#92;&quot;Plant 4&#92;&quot;:0.097,&#92;&quot;Plant 5&#92;&quot;:0.186,&#92;&quot;Plant 6&#92;&quot;:0.108,&#92;&quot;Plant 7&#92;&quot;:0.782,&#92;&quot;Plant 8&#92;&quot;:0.41,&#92;&quot;Plant 9&#92;&quot;:0.612,&#92;&quot;Plant 10&#92;&quot;:0.365,&#92;&quot;Total load&#92;&quot;:0.695,&#92;&quot;Load distribution coefficient&#92;&quot;:0.574},{&#92;&quot;Scenario&#92;&quot;:4,&#92;&quot;Wind power&#92;&quot;:0.789,&#92;&quot;Plant 1&#92;&quot;:0.761,&#92;&quot;Plant 2&#92;&quot;:0.142,&#92;&quot;Plant 3&#92;&quot;:0.645,&#92;&quot;Plant 4&#92;&quot;:0.354,&#92;&quot;Plant 5&#92;&quot;:0.753,&#92;&quot;Plant 6&#92;&quot;:0.633,&#92;&quot;Plant 7&#92;&quot;:0.039,&#92;&quot;Plant 8&#92;&quot;:0.268,&#92;&quot;Plant 9&#92;&quot;:0.013,&#92;&quot;Plant 10&#92;&quot;:0.769,&#92;&quot;Total load&#92;&quot;:0.878,&#92;&quot;Load distribution coefficient&#92;&quot;:0.736},{&#92;&quot;Scenario&#92;&quot;:5,&#92;&quot;Wind power&#92;&quot;:0.871,&#92;&quot;Plant 1&#92;&quot;:0.27,&#92;&quot;Plant 2&#92;&quot;:0.975,&#92;&quot;Plant 3&#92;&quot;:0.296,&#92;&quot;Plant 4&#92;&quot;:0.974,&#92;&quot;Plant 5&#92;&quot;:0.953,&#92;&quot;Plant 6&#92;&quot;:0.952,&#92;&quot;Plant 7&#92;&quot;:0.985,&#92;&quot;Plant 8&#92;&quot;:0.863,&#92;&quot;Plant 9&#92;&quot;:0.382,&#92;&quot;Plant 10&#92;&quot;:0.276,&#92;&quot;Total load&#92;&quot;:0.807,&#92;&quot;Load distribution coefficient&#92;&quot;:0.988},{&#92;&quot;Scenario&#92;&quot;:6,&#92;&quot;Wind power&#92;&quot;:0.188,&#92;&quot;Plant 1&#92;&quot;:0.294,&#92;&quot;Plant 2&#92;&quot;:0.62,&#92;&quot;Plant 3&#92;&quot;:0.683,&#92;&quot;Plant 4&#92;&quot;:0.922,&#92;&quot;Plant 5&#92;&quot;:0.791,&#92;&quot;Plant 6&#92;&quot;:0.526,&#92;&quot;Plant 7&#92;&quot;:0.352,&#92;&quot;Plant 8&#92;&quot;:0.461,&#92;&quot;Plant 9&#92;&quot;:0.68,&#92;&quot;Plant 10&#92;&quot;:0.292,&#92;&quot;Total load&#92;&quot;:0.901,&#92;&quot;Load distribution coefficient&#92;&quot;:0.133},{&#92;&quot;Scenario&#92;&quot;:7,&#92;&quot;Wind power&#92;&quot;:0.27,&#92;&quot;Plant 1&#92;&quot;:0.962,&#92;&quot;Plant 2&#92;&quot;:0.72,&#92;&quot;Plant 3&#92;&quot;:0.277,&#92;&quot;Plant 4&#92;&quot;:0.969,&#92;&quot;Plant 5&#92;&quot;:0.187,&#92;&quot;Plant 6&#92;&quot;:0.337,&#92;&quot;Plant 7&#92;&quot;:0.278,&#92;&quot;Plant 8&#92;&quot;:0.701,&#92;&quot;Plant 9&#92;&quot;:0.914,&#92;&quot;Plant 10&#92;&quot;:0.085,&#92;&quot;Total load&#92;&quot;:0.857,&#92;&quot;Load distribution coefficient&#92;&quot;:0.113},{&#92;&quot;Scenario&#92;&quot;:8,&#92;&quot;Wind power&#92;&quot;:0.496,&#92;&quot;Plant 1&#92;&quot;:0.913,&#92;&quot;Plant 2&#92;&quot;:0.295,&#92;&quot;Plant 3&#92;&quot;:0.126,&#92;&quot;Plant 4&#92;&quot;:0.051,&#92;&quot;Plant 5&#92;&quot;:0.512,&#92;&quot;Plant 6&#92;&quot;:0.508,&#92;&quot;Plant 7&#92;&quot;:0.314,&#92;&quot;Plant 8&#92;&quot;:0.454,&#92;&quot;Plant 9&#92;&quot;:0.257,&#92;&quot;Plant 10&#92;&quot;:0.188,&#92;&quot;Total load&#92;&quot;:0.438,&#92;&quot;Load distribution coefficient&#92;&quot;:0.702},{&#92;&quot;Scenario&#92;&quot;:9,&#92;&quot;Wind power&#92;&quot;:0.739,&#92;&quot;Plant 1&#92;&quot;:0.568,&#92;&quot;Plant 2&#92;&quot;:0.6,&#92;&quot;Plant 3&#92;&quot;:0.57,&#92;&quot;Plant 4&#92;&quot;:0.884,&#92;&quot;Plant 5&#92;&quot;:0.081,&#92;&quot;Plant 6&#92;&quot;:0.99,&#92;&quot;Plant 7&#92;&quot;:0.64,&#92;&quot;Plant 8&#92;&quot;:0.745,&#92;&quot;Plant 9&#92;&quot;:0.104,&#92;&quot;Plant 10&#92;&quot;:0.263,&#92;&quot;Total load&#92;&quot;:0.589,&#92;&quot;Load distribution coefficient&#92;&quot;:0.058},{&#92;&quot;Scenario&#92;&quot;:10,&#92;&quot;Wind power&#92;&quot;:0.195,&#92;&quot;Plant 1&#92;&quot;:0.485,&#92;&quot;Plant 2&#92;&quot;:0.751,&#92;&quot;Plant 3&#92;&quot;:0.409,&#92;&quot;Plant 4&#92;&quot;:0.77,&#92;&quot;Plant 5&#92;&quot;:0.523,&#92;&quot;Plant 6&#92;&quot;:0.633,&#92;&quot;Plant 7&#92;&quot;:0.487,&#92;&quot;Plant 8&#92;&quot;:0.062,&#92;&quot;Plant 9&#92;&quot;:0.834,&#92;&quot;Plant 10&#92;&quot;:0.645,&#92;&quot;Total load&#92;&quot;:0.785,&#92;&quot;Load distribution coefficient&#92;&quot;:0.56}&#93;&quot;' data-total-rows='10' data-total-columns='13' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Wind power&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 1&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 2&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 3&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 4&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 5&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 6&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 7&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 8&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 9&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 10&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Total load&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Load distribution coefficient&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Scenario&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>\"]"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "a2eeef2d5bcb84a2bbbe548f7d44517d",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "9ff76262aa5a3cd642a48f3b3440d955",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "17d2f723987cd22a0de703f57c6f3a3b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Xref-0' random-id='65774f0e-d8b1-ba1f-11fe-883ba6e1fd71'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Scenario&#92;&quot;:1,&#92;&quot;Wind power generation&#92;&quot;:492.0},{&#92;&quot;Scenario&#92;&quot;:2,&#92;&quot;Wind power generation&#92;&quot;:320.66666666666663},{&#92;&quot;Scenario&#92;&quot;:3,&#92;&quot;Wind power generation&#92;&quot;:154.66666666666663},{&#92;&quot;Scenario&#92;&quot;:4,&#92;&quot;Wind power generation&#92;&quot;:140.66666666666663},{&#92;&quot;Scenario&#92;&quot;:5,&#92;&quot;Wind power generation&#92;&quot;:86.0},{&#92;&quot;Scenario&#92;&quot;:6,&#92;&quot;Wind power generation&#92;&quot;:612.0},{&#92;&quot;Scenario&#92;&quot;:7,&#92;&quot;Wind power generation&#92;&quot;:530.0},{&#92;&quot;Scenario&#92;&quot;:8,&#92;&quot;Wind power generation&#92;&quot;:336.0},{&#92;&quot;Scenario&#92;&quot;:9,&#92;&quot;Wind power generation&#92;&quot;:174.0},{&#92;&quot;Scenario&#92;&quot;:10,&#92;&quot;Wind power generation&#92;&quot;:605.0}&#93;&quot;' data-total-rows='10' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Wind power generation&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Scenario&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "3291dd1ebeca7f4b66cdda018d749328",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "4ccb72eeee8cd0a8c1cd2985fe906c6b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='BYtC-0' random-id='8a228f6a-5230-a1cf-188b-3d38b85723cc'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Scenario&#92;&quot;:1,&#92;&quot;Wind power generation&#92;&quot;:492.0,&#92;&quot;Plant 1&#92;&quot;:900.0,&#92;&quot;Plant 2&#92;&quot;:800.0,&#92;&quot;Plant 3&#92;&quot;:750.0,&#92;&quot;Plant 4&#92;&quot;:600.0,&#92;&quot;Plant 5&#92;&quot;:500.0,&#92;&quot;Plant 6&#92;&quot;:400.0,&#92;&quot;Plant 7&#92;&quot;:500.0,&#92;&quot;Plant 8&#92;&quot;:300.0,&#92;&quot;Plant 9&#92;&quot;:250.0,&#92;&quot;Plant 10&#92;&quot;:200.0},{&#92;&quot;Scenario&#92;&quot;:2,&#92;&quot;Wind power generation&#92;&quot;:320.66666666666663,&#92;&quot;Plant 1&#92;&quot;:900.0,&#92;&quot;Plant 2&#92;&quot;:800.0,&#92;&quot;Plant 3&#92;&quot;:750.0,&#92;&quot;Plant 4&#92;&quot;:600.0,&#92;&quot;Plant 5&#92;&quot;:500.0,&#92;&quot;Plant 6&#92;&quot;:400.0,&#92;&quot;Plant 7&#92;&quot;:0.0,&#92;&quot;Plant 8&#92;&quot;:300.0,&#92;&quot;Plant 9&#92;&quot;:250.0,&#92;&quot;Plant 10&#92;&quot;:200.0},{&#92;&quot;Scenario&#92;&quot;:3,&#92;&quot;Wind power generation&#92;&quot;:154.66666666666663,&#92;&quot;Plant 1&#92;&quot;:900.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:750.0,&#92;&quot;Plant 4&#92;&quot;:600.0,&#92;&quot;Plant 5&#92;&quot;:500.0,&#92;&quot;Plant 6&#92;&quot;:400.0,&#92;&quot;Plant 7&#92;&quot;:500.0,&#92;&quot;Plant 8&#92;&quot;:300.0,&#92;&quot;Plant 9&#92;&quot;:250.0,&#92;&quot;Plant 10&#92;&quot;:200.0},{&#92;&quot;Scenario&#92;&quot;:4,&#92;&quot;Wind power generation&#92;&quot;:140.66666666666663,&#92;&quot;Plant 1&#92;&quot;:900.0,&#92;&quot;Plant 2&#92;&quot;:800.0,&#92;&quot;Plant 3&#92;&quot;:750.0,&#92;&quot;Plant 4&#92;&quot;:600.0,&#92;&quot;Plant 5&#92;&quot;:500.0,&#92;&quot;Plant 6&#92;&quot;:400.0,&#92;&quot;Plant 7&#92;&quot;:500.0,&#92;&quot;Plant 8&#92;&quot;:300.0,&#92;&quot;Plant 9&#92;&quot;:250.0,&#92;&quot;Plant 10&#92;&quot;:200.0},{&#92;&quot;Scenario&#92;&quot;:5,&#92;&quot;Wind power generation&#92;&quot;:86.0,&#92;&quot;Plant 1&#92;&quot;:900.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:750.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:0.0,&#92;&quot;Plant 8&#92;&quot;:300.0,&#92;&quot;Plant 9&#92;&quot;:250.0,&#92;&quot;Plant 10&#92;&quot;:200.0},{&#92;&quot;Scenario&#92;&quot;:6,&#92;&quot;Wind power generation&#92;&quot;:612.0,&#92;&quot;Plant 1&#92;&quot;:900.0,&#92;&quot;Plant 2&#92;&quot;:800.0,&#92;&quot;Plant 3&#92;&quot;:750.0,&#92;&quot;Plant 4&#92;&quot;:600.0,&#92;&quot;Plant 5&#92;&quot;:500.0,&#92;&quot;Plant 6&#92;&quot;:400.0,&#92;&quot;Plant 7&#92;&quot;:500.0,&#92;&quot;Plant 8&#92;&quot;:300.0,&#92;&quot;Plant 9&#92;&quot;:250.0,&#92;&quot;Plant 10&#92;&quot;:200.0},{&#92;&quot;Scenario&#92;&quot;:7,&#92;&quot;Wind power generation&#92;&quot;:530.0,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:800.0,&#92;&quot;Plant 3&#92;&quot;:750.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:500.0,&#92;&quot;Plant 6&#92;&quot;:400.0,&#92;&quot;Plant 7&#92;&quot;:500.0,&#92;&quot;Plant 8&#92;&quot;:300.0,&#92;&quot;Plant 9&#92;&quot;:250.0,&#92;&quot;Plant 10&#92;&quot;:200.0},{&#92;&quot;Scenario&#92;&quot;:8,&#92;&quot;Wind power generation&#92;&quot;:336.0,&#92;&quot;Plant 1&#92;&quot;:900.0,&#92;&quot;Plant 2&#92;&quot;:800.0,&#92;&quot;Plant 3&#92;&quot;:750.0,&#92;&quot;Plant 4&#92;&quot;:600.0,&#92;&quot;Plant 5&#92;&quot;:500.0,&#92;&quot;Plant 6&#92;&quot;:400.0,&#92;&quot;Plant 7&#92;&quot;:500.0,&#92;&quot;Plant 8&#92;&quot;:300.0,&#92;&quot;Plant 9&#92;&quot;:250.0,&#92;&quot;Plant 10&#92;&quot;:200.0},{&#92;&quot;Scenario&#92;&quot;:9,&#92;&quot;Wind power generation&#92;&quot;:174.0,&#92;&quot;Plant 1&#92;&quot;:900.0,&#92;&quot;Plant 2&#92;&quot;:800.0,&#92;&quot;Plant 3&#92;&quot;:750.0,&#92;&quot;Plant 4&#92;&quot;:600.0,&#92;&quot;Plant 5&#92;&quot;:500.0,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:500.0,&#92;&quot;Plant 8&#92;&quot;:300.0,&#92;&quot;Plant 9&#92;&quot;:250.0,&#92;&quot;Plant 10&#92;&quot;:200.0},{&#92;&quot;Scenario&#92;&quot;:10,&#92;&quot;Wind power generation&#92;&quot;:605.0,&#92;&quot;Plant 1&#92;&quot;:900.0,&#92;&quot;Plant 2&#92;&quot;:800.0,&#92;&quot;Plant 3&#92;&quot;:750.0,&#92;&quot;Plant 4&#92;&quot;:600.0,&#92;&quot;Plant 5&#92;&quot;:500.0,&#92;&quot;Plant 6&#92;&quot;:400.0,&#92;&quot;Plant 7&#92;&quot;:500.0,&#92;&quot;Plant 8&#92;&quot;:300.0,&#92;&quot;Plant 9&#92;&quot;:250.0,&#92;&quot;Plant 10&#92;&quot;:200.0}&#93;&quot;' data-total-rows='10' data-total-columns='11' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Wind power generation&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 1&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 2&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 3&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 4&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 5&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 6&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 7&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 8&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 9&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 10&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Scenario&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "3540436ac0cab3aeda718f311983a763",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "d4492f7b0626c388f8ebbfa4414e2cb2",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "fd91a8442201afb84a67493dd3063d1e",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "90771b9ed138a7fd4abc63f3cb9f99ce",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": "bd9e72011d8037044ebd3701e4d70712",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": "a4c829c51dc5cd9f39234f755e1ba070",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": "9ed1e46bd5d57a520803382a1dd417c7",
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "KeyError",
+          "evalue": "'Load distribution coefficient'",
+          "traceback": [
+            "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"/home/erik/uni/EG2230/.venv/lib/python3.13/site-packages/pandas/core/indexes/base.py\"</span>, line <span class=\"m\">3816</span>, in <span class=\"n\">get_loc</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_engine</span><span class=\"o\">.</span><span class=\"n\">get_loc</span><span class=\"p\">(</span><span class=\"n\">casted_key</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"pandas/_libs/index.pyx\"</span>, line <span class=\"m\">172</span>, in <span class=\"n\">pandas._libs.index.IndexEngine.get_loc</span>\n  File <span class=\"nb\">\"pandas/_libs/index.pyx\"</span>, line <span class=\"m\">201</span>, in <span class=\"n\">pandas._libs.index.IndexEngine.get_loc</span>\n  File <span class=\"nb\">\"pandas/_libs/hashtable_class_helper.pxi\"</span>, line <span class=\"m\">7726</span>, in <span class=\"n\">pandas._libs.hashtable.PyObjectHashTable.get_item</span>\n  File <span class=\"nb\">\"pandas/_libs/hashtable_class_helper.pxi\"</span>, line <span class=\"m\">7734</span>, in <span class=\"n\">pandas._libs.hashtable.PyObjectHashTable.get_item</span>\n<span class=\"gr\">KeyError</span>: <span class=\"n\">'Load distribution coefficient'</span>\n\n<span class=\"gt\">The above exception was the direct cause of the following exception:</span>\n\n<span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"/tmp/marimo_5101/__marimo__cell_qnkX_.py\"</span>, line <span class=\"m\">100</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">output1</span> <span class=\"o\">=</span> <span class=\"n\">simulation</span><span class=\"p\">(</span><span class=\"n\">max_transmission</span><span class=\"o\">=</span> <span class=\"mi\">600</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"/tmp/marimo_5101/__marimo__cell_qnkX_.py\"</span>, line <span class=\"m\">14</span>, in <span class=\"n\">simulation</span>\n<span class=\"w\">    </span><span class=\"n\">C</span> <span class=\"o\">=</span> <span class=\"n\">_scenario</span><span class=\"p\">[</span><span class=\"s1\">'Load distribution coefficient'</span><span class=\"p\">]</span>\n<span class=\"w\">        </span><span class=\"pm\">~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"/home/erik/uni/EG2230/.venv/lib/python3.13/site-packages/pandas/core/series.py\"</span>, line <span class=\"m\">1102</span>, in <span class=\"n\">__getitem__</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_get_value</span><span class=\"p\">(</span><span class=\"n\">key</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~~~~~~^^^^^</span>\n  File <span class=\"nb\">\"/home/erik/uni/EG2230/.venv/lib/python3.13/site-packages/pandas/core/series.py\"</span>, line <span class=\"m\">1189</span>, in <span class=\"n\">_get_value</span>\n<span class=\"w\">    </span><span class=\"n\">loc</span> <span class=\"o\">=</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">index</span><span class=\"o\">.</span><span class=\"n\">get_loc</span><span class=\"p\">(</span><span class=\"n\">label</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"/home/erik/uni/EG2230/.venv/lib/python3.13/site-packages/pandas/core/indexes/base.py\"</span>, line <span class=\"m\">3823</span>, in <span class=\"n\">get_loc</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"ne\">KeyError</span><span class=\"p\">(</span><span class=\"n\">key</span><span class=\"p\">)</span> <span class=\"kn\">from</span><span class=\"w\"> </span><span class=\"nn\">err</span>\n<span class=\"gr\">KeyError</span>: <span class=\"n\">'Load distribution coefficient'</span>\n</pre></div>\n</span>"
+          ],
+          "code": "\ndef simulation(max_transmission):\n    # # Model parameters\n    # max_transmission = 600 # MW\n\n    output = pd.DataFrame(columns=['Scenario', 'TOC', 'ENS', 'Transmission']).set_index('Scenario')\n\n    output[cols] = None\n\n    for _i,_scenario in data.iterrows():\n\n        print(f\"Scenario = {_i}\")\n\n        C = _scenario['Load distribution coefficient']\n        total_load = _scenario['Total load']\n\n        # load in each area\n        north_load = (1-C) * total_load\n        south_load = C * total_load\n    \n        output.loc[_i, 'North load'] = north_load\n        output.loc[_i, 'South load'] = south_load\n\n        south_generation = 0\n        north_generation = 0\n        TOC = 0\n        transmission = 0\n\n        # Wind (in the south)\n        production = min(south_load, _scenario['Wind power generation'])\n        south_load -= production\n        TOC += 0  \n\n        # we can export\n        export_production = 0\n        if south_load == 0 and _scenario['Wind power generation'] - production > 0 and abs(transmission) < max_transmission:\n            export_production = min(north_load, _scenario['Wind power generation'] - production, max_transmission - abs(transmission))\n            north_load -= export_production\n            transmission += export_production\n\n        wind_generation = production + export_production\n        south_generation += wind_generation\n    \n        _vals = []\n        for _j, power_plant_production in enumerate(_scenario[1:11]):  \n\n            area, cost = thermal_power_plants.loc[_j, [\"Area\", \"Variable cost [x/MWh]\"]]\n\n            if area == \"North\":\n            \n                production = min(north_load, power_plant_production)\n            \n                north_load -= production\n        \n                export_production = 0\n                if north_load == 0 and power_plant_production - production > 0 and abs(transmission) < max_transmission and south_load > 0:\n                    print('we are exporting from north to south')\n                \n                    export_production = min(south_load, power_plant_production - production, max_transmission - abs(transmission))\n                    south_load -= export_production\n                    transmission-= export_production\n                \n\n                TOC += (production + export_production ) * cost\n                _vals.append(production + export_production)\n                north_generation += production + export_production\n            else:\n\n                production = min(south_load, power_plant_production)\n\n                south_load -= production\n        \n                export_production = 0\n            \n                if south_load == 0 and power_plant_production - production > 0 and abs(transmission) < max_transmission and north_load > 0:\n                \n                    print('we are exporting from south to north')\n                    export_production = min(north_load, power_plant_production - production, max_transmission - abs(transmission))\n                    north_load -= export_production\n                    transmission += export_production\n        \n                TOC += (production + export_production ) * cost\n                _vals.append(production + export_production)\n                south_generation += production + export_production\n    \n        output.loc[_i, cols] = _vals \n        output.loc[_i, 'TOC'] = TOC\n    \n        output.loc[_i, 'Wind generation'] = wind_generation\n        output.loc[_i, 'South generation'] = south_generation\n        output.loc[_i, 'North generation'] = north_generation\n\n        LOLO = (north_load > 0) or (south_load > 0)\n    \n        output.loc[_i, 'LOLO'] = LOLO\n        output.loc[_i, 'ENS'] = north_load + south_load \n        output.loc[_i, 'Transmission'] = transmission \n    return output\n\noutput1 = simulation(max_transmission= 600)"
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Scenario = 1\n",
+          "mimetype": "text/plain"
+        },
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"/home/erik/uni/EG2230/.venv/lib/python3.13/site-packages/pandas/core/indexes/base.py\"</span>, line <span class=\"m\">3816</span>, in <span class=\"n\">get_loc</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_engine</span><span class=\"o\">.</span><span class=\"n\">get_loc</span><span class=\"p\">(</span><span class=\"n\">casted_key</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"pandas/_libs/index.pyx\"</span>, line <span class=\"m\">172</span>, in <span class=\"n\">pandas._libs.index.IndexEngine.get_loc</span>\n  File <span class=\"nb\">\"pandas/_libs/index.pyx\"</span>, line <span class=\"m\">201</span>, in <span class=\"n\">pandas._libs.index.IndexEngine.get_loc</span>\n  File <span class=\"nb\">\"pandas/_libs/hashtable_class_helper.pxi\"</span>, line <span class=\"m\">7726</span>, in <span class=\"n\">pandas._libs.hashtable.PyObjectHashTable.get_item</span>\n  File <span class=\"nb\">\"pandas/_libs/hashtable_class_helper.pxi\"</span>, line <span class=\"m\">7734</span>, in <span class=\"n\">pandas._libs.hashtable.PyObjectHashTable.get_item</span>\n<span class=\"gr\">KeyError</span>: <span class=\"n\">'Load distribution coefficient'</span>\n\n<span class=\"gt\">The above exception was the direct cause of the following exception:</span>\n\n<span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">\"/tmp/marimo_5101/__marimo__cell_qnkX_.py\"</span>, line <span class=\"m\">100</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">output1</span> <span class=\"o\">=</span> <span class=\"n\">simulation</span><span class=\"p\">(</span><span class=\"n\">max_transmission</span><span class=\"o\">=</span> <span class=\"mi\">600</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"/tmp/marimo_5101/__marimo__cell_qnkX_.py\"</span>, line <span class=\"m\">14</span>, in <span class=\"n\">simulation</span>\n<span class=\"w\">    </span><span class=\"n\">C</span> <span class=\"o\">=</span> <span class=\"n\">_scenario</span><span class=\"p\">[</span><span class=\"s1\">'Load distribution coefficient'</span><span class=\"p\">]</span>\n<span class=\"w\">        </span><span class=\"pm\">~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">\"/home/erik/uni/EG2230/.venv/lib/python3.13/site-packages/pandas/core/series.py\"</span>, line <span class=\"m\">1102</span>, in <span class=\"n\">__getitem__</span>\n<span class=\"w\">    </span><span class=\"k\">return</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_get_value</span><span class=\"p\">(</span><span class=\"n\">key</span><span class=\"p\">)</span>\n<span class=\"w\">           </span><span class=\"pm\">~~~~~~~~~~~~~~~^^^^^</span>\n  File <span class=\"nb\">\"/home/erik/uni/EG2230/.venv/lib/python3.13/site-packages/pandas/core/series.py\"</span>, line <span class=\"m\">1189</span>, in <span class=\"n\">_get_value</span>\n<span class=\"w\">    </span><span class=\"n\">loc</span> <span class=\"o\">=</span> <span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">index</span><span class=\"o\">.</span><span class=\"n\">get_loc</span><span class=\"p\">(</span><span class=\"n\">label</span><span class=\"p\">)</span>\n  File <span class=\"nb\">\"/home/erik/uni/EG2230/.venv/lib/python3.13/site-packages/pandas/core/indexes/base.py\"</span>, line <span class=\"m\">3823</span>, in <span class=\"n\">get_loc</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"ne\">KeyError</span><span class=\"p\">(</span><span class=\"n\">key</span><span class=\"p\">)</span> <span class=\"kn\">from</span><span class=\"w\"> </span><span class=\"nn\">err</span>\n<span class=\"gr\">KeyError</span>: <span class=\"n\">'Load distribution coefficient'</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback",
+          "code": "\ndef simulation(max_transmission):\n    # # Model parameters\n    # max_transmission = 600 # MW\n\n    output = pd.DataFrame(columns=['Scenario', 'TOC', 'ENS', 'Transmission']).set_index('Scenario')\n\n    output[cols] = None\n\n    for _i,_scenario in data.iterrows():\n\n        print(f\"Scenario = {_i}\")\n\n        C = _scenario['Load distribution coefficient']\n        total_load = _scenario['Total load']\n\n        # load in each area\n        north_load = (1-C) * total_load\n        south_load = C * total_load\n    \n        output.loc[_i, 'North load'] = north_load\n        output.loc[_i, 'South load'] = south_load\n\n        south_generation = 0\n        north_generation = 0\n        TOC = 0\n        transmission = 0\n\n        # Wind (in the south)\n        production = min(south_load, _scenario['Wind power generation'])\n        south_load -= production\n        TOC += 0  \n\n        # we can export\n        export_production = 0\n        if south_load == 0 and _scenario['Wind power generation'] - production > 0 and abs(transmission) < max_transmission:\n            export_production = min(north_load, _scenario['Wind power generation'] - production, max_transmission - abs(transmission))\n            north_load -= export_production\n            transmission += export_production\n\n        wind_generation = production + export_production\n        south_generation += wind_generation\n    \n        _vals = []\n        for _j, power_plant_production in enumerate(_scenario[1:11]):  \n\n            area, cost = thermal_power_plants.loc[_j, [\"Area\", \"Variable cost [x/MWh]\"]]\n\n            if area == \"North\":\n            \n                production = min(north_load, power_plant_production)\n            \n                north_load -= production\n        \n                export_production = 0\n                if north_load == 0 and power_plant_production - production > 0 and abs(transmission) < max_transmission and south_load > 0:\n                    print('we are exporting from north to south')\n                \n                    export_production = min(south_load, power_plant_production - production, max_transmission - abs(transmission))\n                    south_load -= export_production\n                    transmission-= export_production\n                \n\n                TOC += (production + export_production ) * cost\n                _vals.append(production + export_production)\n                north_generation += production + export_production\n            else:\n\n                production = min(south_load, power_plant_production)\n\n                south_load -= production\n        \n                export_production = 0\n            \n                if south_load == 0 and power_plant_production - production > 0 and abs(transmission) < max_transmission and north_load > 0:\n                \n                    print('we are exporting from south to north')\n                    export_production = min(north_load, power_plant_production - production, max_transmission - abs(transmission))\n                    north_load -= export_production\n                    transmission += export_production\n        \n                TOC += (production + export_production ) * cost\n                _vals.append(production + export_production)\n                south_generation += production + export_production\n    \n        output.loc[_i, cols] = _vals \n        output.loc[_i, 'TOC'] = TOC\n    \n        output.loc[_i, 'Wind generation'] = wind_generation\n        output.loc[_i, 'South generation'] = south_generation\n        output.loc[_i, 'North generation'] = north_generation\n\n        LOLO = (north_load > 0) or (south_load > 0)\n    \n        output.loc[_i, 'LOLO'] = LOLO\n        output.loc[_i, 'ENS'] = north_load + south_load \n        output.loc[_i, 'Transmission'] = transmission \n    return output\n\noutput1 = simulation(max_transmission= 600)"
+        }
+      ]
+    },
+    {
+      "id": "TqIu",
+      "code_hash": "3661391f700b543e0dc991535f4447be",
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "Ancestor raised",
+          "evalue": "An ancestor raised an exception (KeyError): ",
+          "traceback": [],
+          "code": "mo.md(f\"\"\"\n###Results from simulation 1 (max transmission = 600 MW): {mo.as_html(output1)} \n\n### ETOC = {round(ETOC1, 3)} \u00a4/h\n### ELOLO = {ELOLO1 * 100} %\n\"\"\")"
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Vxnm",
+      "code_hash": "ffb20bf24c43c0f8a6d3ab82bdabd931",
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "Ancestor raised",
+          "evalue": "An ancestor raised an exception (KeyError): ",
+          "traceback": [],
+          "code": "ETOC1 = output1['TOC'].mean()\nELOLO1 = output1['LOLO'].mean()"
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "DnEU",
+      "code_hash": "ad177b2e3f2dfc9bca422e7e59459791",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ulZA",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ecfG",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Pvdt",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ZBYS",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    }
+  ]
+}

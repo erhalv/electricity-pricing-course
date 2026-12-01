@@ -1,0 +1,114 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.25.2",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "f1ab4803c60ee908f8c0e3366c54bf87",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "c30b773a79fdf5be9632eb432372d127",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"seminar-1\">Seminar 1</h1>\n<h2 id=\"input\">input</h2>\n<ul>\n<li><marimo-tex class=\"arithmatex\">||(\\Delta f_o= {} \\text{ Hz}||)</marimo-tex></li>\n<li><marimo-tex class=\"arithmatex\">||(\\Delta f_r= 0.2 \\text{ Hz}||)</marimo-tex>\n*</li>\n</ul>\n<h2 id=\"problems\">Problems</h2></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "c79d18747d6226b0f255d88bb5f9d5df",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "9a1e0af88d8b15e1cbc8c60622846e9d",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "787bfb37a86f1187d8315e94e77fbd48",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "1e74a9f31997611e5645dce5dc7baaa0",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "c71d627f41b3e261d67c05f89356a8fb",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "ea4b89edaf921332bc8cdb19e5ed0a02",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "0e1bb638433cdb1605058405ead00c6c",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "c08e826c58d1d995753faf1578442791",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "b1b20f7e1174cade069b409761d55501",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "60f34863cafd5242c0fdf561c7973973",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><ul>\n<li>Which power plants are contributing to the normal\noperation reserve and how large is then the total gain of the normal operation reserve?\n    *</li>\n<li>Which power plants are contributing to the disturbance reserve and how large is then the total gain of the disturbance reserve?</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "c3c1125b05a18ca90cd7721a58d9950e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"ai-prompts\">AI Prompts</h2>\n<blockquote>\n<span class=\"paragraph\">Do you dimension normal operation reserve using delta G = (delta f)*R</span>\n<span class=\"paragraph\">and disturbance reserve from loss of the largest power plan: R = (max capacity) / (delta f)</span>\n</blockquote></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}

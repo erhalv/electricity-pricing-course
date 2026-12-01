@@ -1,0 +1,172 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.0",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "YeQS",
+      "code_hash": "fa307114dd2626010ed5a617d41a5c53",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "EOGs",
+      "code_hash": "8099e88900dbf8d72d5dd09ddaf639a9",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "YFhc",
+      "code_hash": "c194b7496c53166346f3c8a12885e611",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "LCXh",
+      "code_hash": "c0bb03c7e2ed6ee7ce421ea354d250f8",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "sguc",
+      "code_hash": "64d015fd7c6ce8efe8035f6b0b409ae6",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Tkgc",
+      "code_hash": "16f1d14fb6bf52d5af77f66423e60d52",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iQLn",
+      "code_hash": "4da13a0faed670177e1922937f17d891",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "frmk",
+      "code_hash": "e0930a0a7b4a9f3f5af2d54dff043d2b",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "qtIA",
+      "code_hash": "096878217c108bb66be53609ae4fc7ac",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "oVHY",
+      "code_hash": "ffb20bf24c43c0f8a6d3ab82bdabd931",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "qXaf",
+      "code_hash": "890035395a017d0226dc1691727b16b5",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "WCxS",
+      "code_hash": "e661adc8d786d8ebf1cb7c28ed95e5a4",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "YQMX",
+      "code_hash": "f93503cdc9af366cd0d93ba3a4490909",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "xSGl",
+      "code_hash": "6542565e3f7bfb0dff6993d0c2371ac7",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "XDjG",
+      "code_hash": "ec592c6c403b3856fc5b97ddfe510791",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RUSl",
+      "code_hash": "552247440aeb2f2d0544abeae157940d",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "NUyC",
+      "code_hash": "f7f065abafa5f8d6629f4c8bae3f1768",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nSuG",
+      "code_hash": "6ca3428b5224682e858d63e5c3ad95d0",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "GQvA",
+      "code_hash": "88d07cb2acfbd4395807182206517251",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"3c\">3.c</h3>\n<blockquote>\n<span class=\"paragraph\">Is it possible to determine which power plants in Mark that causes the largest expected emissions from 100 samples?</span>\n</blockquote>\n<span class=\"paragraph\">To do this, we start by calculating the emssions for each power plant in the simulations. For scenario i and power plant j:</span>\n<marimo-tex class=\"arithmatex\">||[\n    \\text{CO2 emissions}_{i,j} = G_{i,j} \\beta^E_j,\n||]</marimo-tex><span class=\"paragraph\">where <marimo-tex class=\"arithmatex\">||(G_{i,j}||)</marimo-tex> is the generation of power plant j in scenario i and <marimo-tex class=\"arithmatex\">||(\\beta^E_j||)</marimo-tex> is the emissions for power plant j. Values from the first 5 scenarios are shown in the table below.</span>\n<span class=\"paragraph\"><marimo-ui-element object-id='GQvA-0' random-id='f3f38fe5-9818-78f8-e3c5-9d34d6d6f5d6'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Scenario&#92;&quot;:1,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:0.0,&#92;&quot;Plant 8&#92;&quot;:0.0,&#92;&quot;Plant 9&#92;&quot;:0.0,&#92;&quot;Plant 10&#92;&quot;:0.0},{&#92;&quot;Scenario&#92;&quot;:2,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:0.0,&#92;&quot;Plant 8&#92;&quot;:0.0,&#92;&quot;Plant 9&#92;&quot;:0.0,&#92;&quot;Plant 10&#92;&quot;:0.0},{&#92;&quot;Scenario&#92;&quot;:3,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:0.0,&#92;&quot;Plant 8&#92;&quot;:0.0,&#92;&quot;Plant 9&#92;&quot;:0.0,&#92;&quot;Plant 10&#92;&quot;:0.0},{&#92;&quot;Scenario&#92;&quot;:4,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:376000.0,&#92;&quot;Plant 5&#92;&quot;:395962.7935265021,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:0.0,&#92;&quot;Plant 8&#92;&quot;:0.0,&#92;&quot;Plant 9&#92;&quot;:0.0,&#92;&quot;Plant 10&#92;&quot;:0.0},{&#92;&quot;Scenario&#92;&quot;:5,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:0.0,&#92;&quot;Plant 8&#92;&quot;:0.0,&#92;&quot;Plant 9&#92;&quot;:0.0,&#92;&quot;Plant 10&#92;&quot;:0.0}&#93;&quot;' data-total-rows='5' data-total-columns='10' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Plant 1&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 2&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 3&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 4&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 5&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 6&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 7&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 8&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 9&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 10&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Scenario&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "UrMx",
+      "code_hash": "33e1cc18d96d12fbc1c06fb6604bfa88",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "mybv",
+      "code_hash": "0dba1d4d36e716eae684fda32b381a99",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "uMkK",
+      "code_hash": "9eaced7e413fced2903dba2e429eddc5",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "vVfj",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iWAF",
+      "code_hash": "2b6348163b7bba5f711a886fa5cef395",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "UtTO",
+      "code_hash": "bcaa6178e906542684d03c4091c0ec1d",
+      "outputs": [],
+      "console": []
+    }
+  ]
+}
