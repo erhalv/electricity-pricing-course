@@ -8,7 +8,7 @@
 import marimo
 
 __generated_with = "0.26.0"
-app = marimo.App(width="full")
+app = marimo.App(width="full", layout_file="layouts/problem2.slides.json")
 
 
 @app.cell(hide_code=True)
@@ -23,7 +23,121 @@ def _(mo):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    ## Problem 2
+    ## Problem 1 - Frequency control
+    ### Input / data
+    * The power system in Rike can divided into: North, Central and South.
+    * Maximal transmission between North and Central: 6000 MW
+    * Maximal transmission between Central and South: 3000 MW
+    * Normal reserve operating in 49.9 Hz to 50.1 Hz range
+    * Disturbance reserve operating in 49.5 Hz to 49.9 Hz range
+    """)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ### 1.a
+    >  Study the scenarios in table 2 and compute the forecasted transmission between the areas in
+    the system.
+
+    Let $B_i$ be the balance for the area $i$, we calculate the forecasted balance/imbalance as:
+    $$
+    B_i = G_{i,\mathrm{planned}} + W_{i,\mathrm{forecast}} - L_{i,\mathrm{forecast}},
+    $$
+    where G is the planned base generation, $W_i$ is the forecasted wind generation and $L_i$ is the forecasted load.
+
+    $$
+    B_N = 9245 + 305 - 4225 = 5325\text{ MW}
+    $$
+
+    $$
+    B_C = 5575 + 715 - 9715 = -3425\text{ MW}
+    $$
+
+    $$
+    B_S = 2860 + 890 - 5650 = -1900\text{ MW}
+    $$
+    """)
+
+
+@app.cell
+def _(mo):
+    mo.md(r"""
+    This gives the following forecasted transmissions:
+
+    $$
+    F_{C \to S} = -B_S = 1900 \text{ MW}
+    $$
+
+    $$
+    F_{N \to C} = F_{C \to S} - B_C = 1900 + 3425 = 5325 \text{ MW}
+    $$
+    """)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ### 1.b, 1.c and 1.d
+    For 1.b - 1.d we are asked to find the largest outage that the system can handle. This was solved by setting up the system in excel and then using goal seek to find the maximum allowed outage.
+
+    An overview of the calculation is described below.
+
+    Add add the outage $O_i$ to the balance
+    $$
+    B_i = G_{i,\mathrm{planned}} + W_{i,\mathrm{actual}} - L_{i,\mathrm{actual}} - O_i
+    $$
+    Compute the total deficit:
+    $$
+    P = -(B_N + B_C + B_S)
+    $$
+    """)
+
+
+@app.cell
+def _(mo):
+    mo.md(r"""
+    Normal reserve response:
+    $$
+    \Delta f_{\mathrm{normal}} = -\frac{400}{4000} = -0.1
+    $$
+    Disturbance reserve response:
+    $$
+    \Delta f_{\mathrm{dist}} = -\frac{P-400}{3500}
+    $$
+    Compute balance after reserves response
+    $$
+     B_i^{\mathrm{after}} = B_i - R_{i,\mathrm{normal}} \Delta f_{\mathrm{normal}} - R_{i,\mathrm{dist}} \Delta f_{\mathrm{dist}}
+    $$
+    Compute transmissions:
+    $$
+    F_{C \to S} = -B_S^{\mathrm{after}}
+    $$
+    $$
+    F_{N \to C} = F_{C \to S} - B_C^{\mathrm{after}}
+    $$
+
+    Finally, we find the maximum $O_i$ where the frequency stays above 49.5 Hz and none of the transmission lines get overloaded.
+    """)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    The values for 2.b - 2.c can be found in the table below:
+
+    | Part | Outage | Frequency | North → Central (limit 6000 MW) | Central → South (limit 3000 MW) |
+    |---|---:|---:|---:|---:|
+    | b | 1400 MW in North | **49.500 Hz** | 4525 MW | 1550 MW |
+    | c | 1412.5 MW in Central  | 49.525 Hz | **6000 MW** | 1575 MW |
+    | d | 1230 MW in South | 49.720 Hz | 5805 MW | **3000 MW** |
+    """)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ## Problem 2 - Electricity price and emissions
     ### Input / data
     * Land wants to decrease CO2 emissions by 20 % in 5 years
     * Electricty demand will increase from 150 TWh/year to 160 TWh/year
@@ -59,7 +173,6 @@ def data(pd):
 
     init_demand = 150 # TWh/year
 
-    data
     return (data,)
 
 
@@ -88,8 +201,6 @@ def _(mo):
     > Consider the system in five years (i.e., possibility to build new wind power and the demand is 160 TWh) and assume that a CO2 tax is introduced in Land. How high must the tax be in order to reduce the CO2 emissions by 20% compared to the existing system?
 
     We start by studying the investment cost function for new wind => new wind is function of the electricy price.
-    ![alt](public/invest.png)
-
     The investment cost function can be written as
     $$
         \text{investment cost}(x) = \begin{cases}
@@ -97,6 +208,12 @@ def _(mo):
             300 + 15x & 10 < x \leq 20
         \end{cases}.
     $$
+    """)
+
+
+@app.cell
+def _(mo):
+    mo.md(r"""
     We can get the generation as a function of the electricity price by adding 30 ¤/MWh to the investment cost and then inverting the function:
     $$
         G_{\text{new wind}}(\lambda) = \begin{cases}
@@ -105,7 +222,7 @@ def _(mo):
         \end{cases}.
     $$
 
-    We know solve for the price and CO2 tax in the two price ranges: (430, 480) and (480, 630). Existing wind, Hydro and Nuclear will be running at full capacity giving us in total 130 TWh/year, which mean new solar, coal and gas will supply the remaining 30. We get following two equations for each price range:
+    We now solve for the price and CO2 tax in the two price ranges: (430, 480) and (480, 630). Existing wind, Hydro and Nuclear will be running at full capacity giving us in total 130 TWh/year, which mean new solar, coal and gas will supply the remaining 30. We get following two equations for each price range:
     $$
       \frac{ \lambda  - (\beta_{\text{coal, min}}^C + \beta_{\text{coal}}^E \tau )}{\beta_{\text{coal, max}}^C - \beta_{\text{coal, min}}^C} G_{\text{coal, max}}+
       \frac{ \lambda  - (\beta_{\text{gas, min}}^C + \beta_{\text{gas}}^E \tau )}{\beta_{\text{gas, max}}^C - \beta_{\text{gas, min}}^C}  G_{\text{gas, max}} +
@@ -145,7 +262,7 @@ def _(co2_emission_2a, data, sp):
     _price = sol[_price]
     _tax = sol[_tax]
 
-    _production_capacity_coal*(_price - (_beta_coal_min  + _emissions_coal * _tax ))/_delta_coal, _production_capacity_gas*(_price - (_beta_gas_min  + _emissions_gas * _tax ))/_delta_gas, _price, _tax
+    # _production_capacity_coal*(_price - (_beta_coal_min  + _emissions_coal * _tax ))/_delta_coal, _production_capacity_gas*(_price - (_beta_gas_min  + _emissions_gas * _tax ))/_delta_gas, _price, _tax
 
 
 @app.cell
@@ -176,8 +293,8 @@ def _(co2_emission_2a, data, sp):
 
     new_wind_2b = 1/15 * (_price - 330)
 
-    _production_capacity_coal*(_price - (_beta_coal_min  + _emissions_coal * _tax ))/_delta_coal, _production_capacity_gas*(_price - (_beta_gas_min  + _emissions_gas * _tax ))/_delta_gas, _price, _tax,_emissions_coal * _production_capacity_coal * (_price - (_beta_coal_min  + _emissions_coal * _tax ))/_delta_coal +\
-        _emissions_gas * _production_capacity_gas * (_price - (_beta_gas_min  + _emissions_gas * _tax ))/_delta_gas,
+    # _production_capacity_coal*(_price - (_beta_coal_min  + _emissions_coal * _tax ))/_delta_coal, _production_capacity_gas*(_price - (_beta_gas_min  + _emissions_gas * _tax ))/_delta_gas, _price, _tax,_emissions_coal * _production_capacity_coal * (_price - (_beta_coal_min  + _emissions_coal * _tax ))/_delta_coal +\
+        #     _emissions_gas * _production_capacity_gas * (_price - (_beta_gas_min  + _emissions_gas * _tax ))/_delta_gas,
     return new_wind_2b, sol_2b
 
 
@@ -210,18 +327,15 @@ def _(mo):
     \frac{ \lambda  - (\beta_{\text{gas, min}}^C + \beta_{\text{gas}}^E \varphi - \rho)}{\beta_{\text{gas, max}}^C - \beta_{\text{gas, min}}^C} G_{\text{gas, max}} +
     \frac{ \lambda  - (\beta_{\text{coal, min}}^C + \beta_{\text{coal}}^E \varphi - \rho)}{\beta_{\text{coal, max}}^C - \beta_{\text{coal, min}}^C} G_{\text{coal, max}} + G_{\text{new wind}}(\lambda)= 30,
     $$
+    """)
+
+
+@app.cell
+def _(mo):
+    mo.md(r"""
     Feebate payout balance
     $$
-        \varphi \big (\beta_{\text{gas}}^E  \frac{ \lambda  - (\beta_{\text{gas, min}}^C + \beta_{\text{gas}}^E \varphi - \rho)}{\beta_{\text{gas, max}}^C - \beta_{\text{gas, min}}^C} G_{\text{gas, max}}+
-        \beta_{\text{coal}}^E \frac{ \lambda  - (\beta_{\text{coal, min}}^C + \beta_{\text{coal}}^E \varphi - \rho)}{\beta_{\text{coal, max}}^C - \beta_{\text{coal, min}}^C}G_{\text{coal, max}} \big) \\
-        =
-        \rho \big (\frac{ \lambda  - (\beta_{\text{gas, min}}^C + \beta_{\text{gas}}^E \varphi - \rho)}{\beta_{\text{gas, max}}^C - \beta_{\text{gas, min}}^C} G_{\text{gas, max}}+
-        \frac{ \lambda  - (\beta_{\text{coal, min}}^C + \beta_{\text{coal}}^E \varphi - \rho)}{\beta_{\text{coal, max}}^C - \beta_{\text{coal, min}}^C} G_{\text{coal, max}}\big),
-    $$
-    Emissions
-    $$
-    \beta_{\text{coal}}^E  \frac{ \lambda  - (\beta_{\text{coal, min}}^C + \beta_{\text{coal}}^E \varphi - \rho)}{\beta_{\text{coal, max}}^C - \beta_{\text{coal, min}}^C} G_{\text{coal, max}}+
-    \beta_{\text{gas}}^E  \frac{ \lambda  - (\beta_{\text{gas, min}}^C + \beta_{\text{gas}}^E \varphi - \rho)}{\beta_{\text{gas, max}}^C - \beta_{\text{gas, min}}^C} G_{\text{gas, max}} = 0.8  \times 20000
+        \varphi \big (\beta_{\text{gas}}^E  \frac{ \lambda  - (\beta_{\text{gas, min}}^C + \beta_{\text{gas}}^E \varphi - \rho)}{\beta_{\text{gas, max}}^C - \beta_{\text{gas, min}}^C} G_{\text{gas, max}}+ \beta_{\text{coal}}^E \frac{ \lambda  - (\beta_{\text{coal, min}}^C + \beta_{\text{coal}}^E \varphi - \rho)}{\beta_{\text{coal, max}}^C - \beta_{\text{coal, min}}^C}G_{\text{coal, max}} \big) \\ = \rho \big (\frac{ \lambda  - (\beta_{\text{gas, min}}^C + \beta_{\text{gas}}^E \varphi - \rho)}{\beta_{\text{gas, max}}^C - \beta_{\text{gas, min}}^C} G_{\text{gas, max}}+ \frac{ \lambda  - (\beta_{\text{coal, min}}^C + \beta_{\text{coal}}^E \varphi - \rho)}{\beta_{\text{coal, max}}^C - \beta_{\text{coal, min}}^C} G_{\text{coal, max}}\big),
     $$
     """)
 
@@ -272,13 +386,19 @@ def _(co2_emission_2a, data, pd, sp):
                 })
 
     feebate_2c = pd.DataFrame(_rows)
-    feebate_2c
     return (feebate_2c,)
 
 
 @app.cell(hide_code=True)
 def _(feebate_2c, mo):
-    mo.md(rf"""
+    mo.md(rf'''
+    {mo.md(r"""
+    Emissions
+    $$
+    \beta_{\text{coal}}^E  \frac{ \lambda  - (\beta_{\text{coal, min}}^C + \beta_{\text{coal}}^E \varphi - \rho)}{\beta_{\text{coal, max}}^C - \beta_{\text{coal, min}}^C} G_{\text{coal, max}}+ \beta_{\text{gas}}^E  \frac{ \lambda  - (\beta_{\text{gas, min}}^C + \beta_{\text{gas}}^E \varphi - \rho)}{\beta_{\text{gas, max}}^C - \beta_{\text{gas, min}}^C} G_{\text{gas, max}} = 0.8  \times 20000
+    $$
+    """)}
+
     We get a solution in the (430, 480) range: 
     $$
         \lambda = {feebate_2c['Price (¤/MWh)'].item():.3f} \text{{ ¤/MWh}}
@@ -291,7 +411,7 @@ def _(feebate_2c, mo):
     $$
 
     {feebate_2c['New wind (TWh/year)'].item():.1f} TWh of new anual wind capacity will be built.
-    """)
+    ''')
 
 
 @app.cell(hide_code=True)
@@ -315,7 +435,6 @@ def _(co2_emission_2a, data):
 
     coal_prod_2d = (_coal["Production capability"] )  * (price_2d - _coal["Variable cost min"])/ _coal["Variable cost delta"] 
 
-    price_2d,
     return coal_prod_2d, price_2d
 
 
@@ -349,10 +468,15 @@ def _(mo):
     mo.md(r"""
     ### 2.f
     > Consider the system in five years and assume that Land would introduce eco-labelled electricity, which includes all renewable generation, nuclear power and natural gas. How large much the demand for ecolabelled electricity be in order to reduce the CO2 emissions by at least 20% compared to the existing system? How much extra much the environmentally conscious consumers be willing to pay for ecolabelled electricity compared to grey electricity?
+    """)
 
+
+@app.cell
+def _(mo):
+    mo.md(r"""
     To get the grey electricty ($\lambda_g$) price and eco-friendly electricity ($\lambda_r$) price we solve the following equations in the following price ranges:
-    1. $\lambda_r$ in the range (430, 480) and $\lambda_g $ in the range (300, 400)
-    2. $\lambda_r$ in the range (480, 630) and $\lambda_g $ in the range (300, 400)
+    1. $\lambda_r$ in the range (430, 480) and $\lambda_g$ in the range (300, 400)
+    2. $\lambda_r$ in the range (480, 630) and $\lambda_g$ in the range (300, 400)
 
     $$
       \frac{ \lambda_g  - \beta_{\text{coal, min}}^C}{\beta_{\text{coal, max}}^C - \beta_{\text{coal, min}}^C}  G_{\text{coal, max}} +
@@ -405,22 +529,21 @@ def _(co2_emission_2a, data, sp):
             30,
         )
         for _solution in sp.solve((_supply_eq, _emissions_eq), (_grey_price, _eco_price), dict=True):
-        
+    
             _grey = _solution[_grey_price]
             _eco = _solution[_eco_price]
 
             if (_wind_min <= _eco and _eco <= _wind_max) and (300 <= _grey and _grey <= 400):
-
-                print("valid range", (_wind_min, _wind_max))
-            
-                _eco_demand = (30 + _gas_supply + _wind_supply).subs(_solution)
+    
+                # print("valid range", (_wind_min, _wind_max))
+        
+                _eco_demand = (130 + _gas_supply + _wind_supply).subs(_solution)
                 _new_wind = _wind_supply.subs(_solution)
                 _result = (_grey, _eco, _eco_demand, _eco - _grey, _new_wind)
                 if _result not in _solutions:
                     _solutions.append(_result)
 
     ((grey_price_2f, eco_price_2f, eco_demand_2f, eco_premium_2f, new_wind_2f),) = _solutions
-    grey_price_2f, eco_price_2f, eco_demand_2f, eco_premium_2f
     return (
         eco_demand_2f,
         eco_premium_2f,
@@ -433,9 +556,21 @@ def _(co2_emission_2a, data, sp):
 @app.cell(hide_code=True)
 def _(eco_demand_2f, eco_price_2f, grey_price_2f, mo, new_wind_2f):
     mo.md(rf"""
-    We get one valid solution in the range (480, 630). The price of the eco-friendly electricity need to be $\lambda_r = {eco_price_2f:.2f}$ and the grey electricty $\lambda_g = {grey_price_2f:.2f}$. The demand for eco-friendly electricity need be {eco_demand_2f:.2f} TWh/year.
+    We get one valid solution in the range (480, 630). The price of the eco-friendly electricity need to be $\lambda_r = {eco_price_2f:.2f}$ and the grey electricty $\lambda_g = {grey_price_2f:.2f}$. The demand for eco-friendly electricity need be {eco_demand_2f:.2f} TWh/year, which is {round(eco_demand_2f / 160, 2) * 100} % of total demand (high).
 
     New wind generation is {new_wind_2f:.1f} TWh/year.
+    """)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ### 2.g and 2.h
+    > Compile the results of questions b–f in a table showing the electricity price, other state or consumer costs or income (such as the income of the CO2 tax) and the amount of new wind power that
+    would be built.
+
+    >Which of the alternatives above would you recommend in order to reduce the CO2 emissions in
+    Land?
     """)
 
 
@@ -462,26 +597,22 @@ def _(
     _auction_payment_billion = (_auction_fixed_price - price_2d) * _auction_wind_twh / 1000
 
     mo.md(rf"""
-    ### 2.g  
-    > Compile the results of questions b–f in a table showing the electricity price, other state or consumer costs or income (such as the income of the CO2 tax) and the amount of new wind power that
-    would be built.
-
-    | Part and policy | Electricity price (¤/MWh) | Other state or consumer costs or income | New wind (TWh/year) | Amounts to add |
-    | --- | ---: | --- | ---: | --- |
-    | 2.b CO₂ tax | {sol_2b[sp.Symbol("x")]:.1f} | CO₂ tax rate of {sol_2b[sp.Symbol("y")]:.3f} ¤/kg. Annual state tax revenue of {_tax_revenue_billion:.2f} billion ¤ | {new_wind_2b:.1f} | |
-    | 2.c Feebate | {feebate_2c["Price (¤/MWh)"].item():.3f} | CO₂ fee of {feebate_2c["CO₂ fee (¤/kg)"].item():.3f} ¤/kg and rebate of {feebate_2c["Payback (¤/MWh)"].item():.3f} ¤/MWh for participating generators | {feebate_2c["New wind (TWh/year)"].item():.1f} | Annual fee receipts and rebate payments |
-    | 2.d Renewable auction | {price_2d:.0f} | Fixed auction price of {_auction_fixed_price} ¤/MWh. Annual state payment of {_auction_payment_billion:.2f} billion ¤ to auction winners | {_auction_wind_twh} | |
-    | 2.e Green certificates | 380 | Consumer quota of 15%, certificate price of 160 ¤ per certificate, and penalty above 160 ¤ per missing certificate | 14 | Annual consumer spending on certificates |
-    | 2.f Eco-labelled electricity | {grey_price_2f:.0f} (grey), {eco_price_2f:.0f} (eco-labelled) | Eco-labelled consumers pay a premium of {eco_premium_2f:.0f} ¤/MWh | {new_wind_2f:.1f} | Annual consumer spending on the premium |
+    | Part and policy | Electricity price (¤/MWh) | Other state or consumer costs or income | New wind (TWh/year) |
+    | --- | ---: | --- | ---: |
+    | 2.b CO₂ tax | {sol_2b[sp.Symbol("x")]:.1f} | CO₂ tax rate of {sol_2b[sp.Symbol("y")]:.3f} ¤/kg. Annual state tax revenue of {_tax_revenue_billion:.2f} billion ¤ | {new_wind_2b:.1f} | 
+    | 2.c Feebate | {feebate_2c["Price (¤/MWh)"].item():.3f} | CO₂ fee of {feebate_2c["CO₂ fee (¤/kg)"].item():.3f} ¤/kg and rebate of {feebate_2c["Payback (¤/MWh)"].item():.3f} ¤/MWh for participating generators | {feebate_2c["New wind (TWh/year)"].item():.1f} |
+    | 2.d Renewable auction | {price_2d:.0f} | Fixed auction price of {_auction_fixed_price} ¤/MWh. Annual state payment of {_auction_payment_billion:.2f} billion ¤ to auction winners | {_auction_wind_twh} |
+    | 2.e Green certificates | 380 | Consumer quota of 15%, certificate price of 160 ¤ per certificate, and penalty above 160 ¤ per missing certificate | 14 |
+    | 2.f Eco-labelled electricity | {grey_price_2f:.0f} (grey), {eco_price_2f:.0f} (eco-labelled) | Eco-labelled consumers pay a premium of {eco_premium_2f:.0f} ¤/MWh, and demand would need to be 92 % of total demand | {new_wind_2f:.1f}  |
     """)
 
 
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    ### 2.h
-    >Which of the alternatives above would you recommend in order to reduce the CO2 emissions in
-    Land?
+    **Suggestion:** Green certificates.
+
+    I would choose green certificates for Land because they reduce CO2 emissions by 20% without requiring state financing. A quota of 15% means that 14 TWh/year of new wind power will be built. The cost is shared by all consumers and adds 24 ¤/MWh to the electricity price on average. One drawback is that consumers also pay for certificates from existing wind power. I would still choose green certificates because the quota creates demand for new wind power even if few consumers are willing to pay extra for eco-labelled electricity.
     """)
 
 

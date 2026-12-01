@@ -1,12 +1,13 @@
 import marimo
 
 __generated_with = "0.26.0"
-app = marimo.App(width="full")
+app = marimo.App(width="full", layout_file="layouts/problem3.slides.json")
 
 
 @app.cell
 def _():
     import marimo as mo
+
 
     return (mo,)
 
@@ -14,14 +15,14 @@ def _():
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
-    ## Problem 3
+    ## Problem 3 - Monte carlo simulation
 
     ### Input / data
     * Mark is split into East and West
-    * Transmission capacity: 1500 W
+    * Transmission capacity: 1500 MW
     * All wind capacity is located in West
 
-    #### We start with finding the inverse of the duration curves.
+    We start with finding the inverse of the duration curves.
     """)
 
 
@@ -132,7 +133,7 @@ def _():
     }).set_index("Scenario")
 
 
-    thermal_power_plants, scenarios
+    # thermal_power_plants, scenarios
     return pd, scenarios, thermal_power_plants
 
 
@@ -168,7 +169,8 @@ def _(
     data['Total load'] = scenarios['Total load'].apply(inverse_load)
 
     data['Load distribution coefficient'] = scenarios['Load distribution coefficient'].apply(inverse_duration_load_coefficient)
-    data
+
+    # data
     return cols, data
 
 
@@ -179,6 +181,41 @@ def _(mo):
     > Use the random values in table 5 to generate five scenarios for the electricity market in Mark.
     Show how the total operation cost is computed in these scenarios and estimate the expected total operation cost. Moreover, show how it is determined if load shedding is necessary or not in these scenarios
     and estimate the loss of load probability.
+
+    We start by describing how TOC and LOLO are computed for each scenario.
+    """)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    The simulation follows this procedure for each scenario:
+    1. Compute area load/demand
+        * $D^\text{{West}} = C D^\text{{tot}}$ MW
+        * $D^\text{{East}} = (1-C) D^\text{{tot}}$  MW
+    2. Allocate wind
+       * Wind generation = min($D^\text{{West}}$, available wind)
+       * Decrease the West demand with wind generation
+       * If wind export is possible: (West demand = 0 and available wind and transmission is ok)
+           * Increase wind generation by: min(unused wind, remaining East demand, available transmission capacity)
+           * Decrease East demand with same amount
+           * Increase transmission (positive for West export, negative for East export)
+    """)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    3. Iterate thermal power plants starting with the cheapest
+       * Power plant generation = min($D^\text{{Area}}$, available capacity)
+       * Decrease the area demand with generation
+       * If export is possible: (area demand = 0 and available capacity and transmission is ok)
+           * Increase power plant generation by: min($D^\text{{Export area}}$, available capacity )
+           * Decrease export area demand with same amount
+           * Increase transmission (positive for West export, negative for East export)
+       * Increase TOC by: variable cost $\times$ total generation
+    4. If West demand > 0 or East demand > 0 after the steps above we get **load shedding**
+        * Set LOLO = 1
     """)
 
 
@@ -194,7 +231,7 @@ def _(cols, pd, thermal_power_plants):
 
         for _i,_scenario in data.iterrows():
 
-            print(f"Scenario = {_i}")
+            # print(f"Scenario = {_i}")
 
             C = _scenario['Load distribution coefficient']
             total_load = _scenario['Total load']
@@ -202,7 +239,7 @@ def _(cols, pd, thermal_power_plants):
             # load in each area
             east_load = (1-C) * total_load
             west_load = C * total_load
-    
+
             output.loc[_i, 'East load'] = east_load
             output.loc[_i, 'West load'] = west_load
 
@@ -225,26 +262,26 @@ def _(cols, pd, thermal_power_plants):
 
             wind_generation = production + export_production
             west_generation += wind_generation
-    
+
             _vals = []
             for _j, power_plant_production in enumerate(_scenario[1:11]):  
 
                 area, cost = thermal_power_plants.loc[_j, ["Area", "Variable cost [x/MWh]"]]
 
                 if area == "East":
-            
-                    production = min(east_load, power_plant_production)
-            
-                    east_load -= production
         
+                    production = min(east_load, power_plant_production)
+        
+                    east_load -= production
+    
                     export_production = 0
                     if east_load == 0 and power_plant_production - production > 0 and abs(transmission) < max_transmission and west_load > 0:
-                        print('we are exporting from north to south')
-                
+                        #print('we are exporting from north to south')
+            
                         export_production = min(west_load, power_plant_production - production, max_transmission - abs(transmission))
                         west_load -= export_production
                         transmission-= export_production
-                
+            
 
                     TOC += (production + export_production ) * cost
                     _vals.append(production + export_production)
@@ -254,29 +291,29 @@ def _(cols, pd, thermal_power_plants):
                     production = min(west_load, power_plant_production)
 
                     west_load -= production
-        
+    
                     export_production = 0
-            
+        
                     if west_load == 0 and power_plant_production - production > 0 and abs(transmission) < max_transmission and east_load > 0:
-                
-                        print('we are exporting from west to east')
+            
+                        #print('we are exporting from west to east')
                         export_production = min(east_load, power_plant_production - production, max_transmission - abs(transmission))
                         east_load -= export_production
                         transmission += export_production
-        
+    
                     TOC += (production + export_production ) * cost
                     _vals.append(production + export_production)
                     west_generation += production + export_production
-    
+
             output.loc[_i, cols] = _vals 
             output.loc[_i, 'TOC'] = TOC
-    
+
             output.loc[_i, 'Wind generation'] = wind_generation
             output.loc[_i, 'West generation'] = west_generation 
             output.loc[_i, 'East generation'] = east_generation
 
             LOLO = (east_load > 0) or (west_load > 0)
-    
+
             output.loc[_i, 'LOLO'] = LOLO
             output.loc[_i, 'ENS'] = east_load + west_load 
             output.loc[_i, 'Transmission'] = transmission 
@@ -294,10 +331,13 @@ def _(data, simulation):
 @app.cell(hide_code=True)
 def _(ELOLO1, ETOC1, mo, output1):
     mo.md(rf"""
-    #### Results from simulation 1 (max transmission = 1500 MW): {mo.as_html(output1)} 
+    Results from the simulation based on the 5 given scenarios (max transmission = 1500 MW): 
+
+    {mo.as_html(output1.iloc[:, :10]).style({"zoom": "70%", "width": "fit-content"})} 
+    {mo.as_html(output1.iloc[:, 10:]).style({"zoom": "70%", "width": "fit-content"})} 
 
     * ETOC = {round(ETOC1, 3)} ¤/h = {round(ETOC1 * 365 * 24 / 1e9, 3)} bn ¤ /year
-    * ELOLO = {ELOLO1 * 100} %
+    * LOLP = {ELOLO1 * 100} %
     """)
 
 
@@ -306,39 +346,6 @@ def _(output1):
     ETOC1 = output1['TOC'].mean()
     ELOLO1 = output1['LOLO'].mean()
     return ELOLO1, ETOC1
-
-
-@app.cell(hide_code=True)
-def _(mo):
-    mo.md(r"""
-    #### How TOC and LOLO are computed for each scenario
-    1. Compute area load/demand
-        * $D^\text{{West}} = C D^\text{{tot}}$ MW
-        * $D^\text{{Easat}} = (1-C) D^\text{{tot}}$  MW
-    2. Allocate wind
-       * Wind generation = min($D^\text{{West}}$, available wind)
-       * Decrease the West demand with wind generation
-       * If wind export is possible: (`West demand = 0 and available wind and transmission is ok`)
-           * Increase wind generation by: min($D^\text{{West}}$, available wind )
-           * Decrease East demand with same amount
-           * Increase transmission (positive for West export, negative for East export)
-    """)
-
-
-@app.cell(hide_code=True)
-def _(mo):
-    mo.md(r"""
-    3. Iterate thermal power plants starting with the cheapest
-       * Power plant generation = min($D^\text{{Area}}$, available capacity)
-       * Decrease the area demand with generation
-       * If export is possible: (`area demand = 0 and available capacity and transmission is ok`)
-           * Increase power plant generation by: min($D^\text{{Export area}}$, available capacity )
-           * Decrease export area demand with same amount
-           * Increase transmission (positive for south export, negative for north export)
-       * Increase TOC by: variable cost $\times$ total generation
-    4. If West demand > 0 or East demand > 0 after the steps above we get **load shedding**
-        * Set LOLO = 1
-    """)
 
 
 @app.cell(hide_code=True)
@@ -361,10 +368,19 @@ def _(pd, scenarios):
 
     scenarios2 = scenarios2.set_index("Scenario")
 
-    scenarios2.to_excel("./assignment_1/3b_input.xlsx")
-
-    scenarios2
+    scenarios2.to_excel("./assignment_1/3b_random_values.xlsx")
     return np, scenarios2
+
+
+@app.cell(hide_code=True)
+def _(data2, mo, scenarios2):
+    mo.md(rf"""
+    The values for the 100 scenarios was generated by `numpy` using `seed = 1904`. The table below shows a subset of the values from the 5 first scenarios.
+    {mo.as_html(scenarios2.iloc[:5, :5])}
+
+    After applying the inverse duration curves: 
+    {mo.as_html(data2.iloc[:5, :5])}
+    """)
 
 
 @app.cell
@@ -400,8 +416,7 @@ def _(
 
     data2['Load distribution coefficient'] = scenarios2['Load distribution coefficient'].apply(inverse_duration_load_coefficient)
 
-    data2
-
+    data2.to_excel("./assignment_1/3b_input.xlsx")
     return (data2,)
 
 
@@ -415,15 +430,18 @@ def _(data2, simulation):
 
 @app.cell
 def _(output2):
-    output2
-
-
-@app.cell
-def _(output2):
     ETOC2 = output2['TOC'].mean()
     ELOLO2 = output2['LOLO'].mean()
+    return ELOLO2, ETOC2
 
-    ETOC2, ELOLO2
+
+@app.cell(hide_code=True)
+def _(ELOLO2, ETOC2, mo):
+    mo.md(rf"""
+    After running the simulation we get
+    * ETOC = {round(ETOC2, 3)} ¤/h = {round(ETOC2 * 365 * 24 / 1e9, 3)} bn ¤ /year
+    * LOLP = {ELOLO2 * 100} %
+    """)
 
 
 @app.cell(hide_code=True)
@@ -436,9 +454,9 @@ def _(co2, mo):
     $$
         \text{{CO2 emissions}}_{{i,j}} = G_{{i,j}} \beta^E_j,
     $$
-    where $G_{{i,j}}$ is the generation of power plant j in scenario i and $\beta^E_j$ is the emissions for power plant j. Values from the first 5 scenarios are shown in the table below.
+    where $G_{{i,j}}$ is the generation of power plant j in scenario i and $\beta^E_j$ is the emissions for power plant j. Values from the first 5 scenarios from the first 5 power plants are shown in the table below.
 
-    {mo.as_html(co2.head())}
+    {mo.as_html(co2.iloc[:5, :5])}
     """)
 
 
@@ -469,29 +487,37 @@ def _(co2, np, pd):
         )
 
     emission_differences = pd.concat(_matrices, names=["Scenario", "Plant"])
-    emission_differences
     return (emission_differences,)
+
+
+@app.cell(hide_code=True)
+def _(mean_emission_differences, mo):
+    mo.md(rf"""
+    From this we can calculate the difference in emissions between all power plants for all scenarios: 
+    $$
+        \Delta \text{{Emissions}}_{{m,i,j}} = G_{{m,i}} \beta^E_i  - G_{{m,j}} \beta^E_j,
+    $$
+    where $m$ is the scenario, and $i$ and $j$ represents power plants. The mean difference over the simulations between all power plants can be found in the table below:
+
+    {mo.as_html(mean_emission_differences).style({"zoom": "60%", "width": "fit-content"})}
+    """)
 
 
 @app.cell
 def _(emission_differences):
-    mean_emission_differences = emission_differences.groupby(level="Plant", sort=False, as_index=True).mean()
-    mean_emission_differences
-
-
-@app.cell
-def _():
-    return
+    mean_emission_differences = emission_differences.groupby(level="Plant", sort=False, as_index=True).mean().round(1)
+    # mean_emission_differences
+    return (mean_emission_differences,)
 
 
 @app.cell(hide_code=True)
 def _(mo, plant5_confidence_intervals):
     mo.md(rf"""
-    We see that Power plant 5 is on average the largest polluter, but to determine if this power plant causes the largest expected emissions we have calculate confidence intervals for each difference:
+    We see that Power plant 5 is on average the largest polluter, but to determine if this power plant causes the largest expected emissions we have to calculate confidence intervals for each difference:
 
     {mo.as_html(plant5_confidence_intervals)}
 
-    We see that the confidence interval for Plant 4 includes 0, this means that we can not say that Power Plant 5 causes the largest expected emissions
+    We see that the confidence interval for Plant 4 includes 0, this means that we **can not determine which power plant that causes the largest expected emissions.**
     """)
 
 
@@ -505,7 +531,7 @@ def _(emission_differences, np, pd):
         "Mean difference [kg/h]": _mean_difference,
         "95% lower [kg/h]": _mean_difference - _margin,
         "95% upper [kg/h]": _mean_difference + _margin,
-    }).rename_axis("Plant")
+    }).rename_axis("Plant").round(1)
     return (plant5_confidence_intervals,)
 
 
