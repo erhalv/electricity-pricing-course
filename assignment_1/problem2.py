@@ -172,7 +172,6 @@ def data(pd):
     data['Variable cost delta'] = data['Variable cost max'] - data['Variable cost min']
 
     init_demand = 150 # TWh/year
-
     return (data,)
 
 
@@ -435,6 +434,7 @@ def _(co2_emission_2a, data):
 
     coal_prod_2d = (_coal["Production capability"] )  * (price_2d - _coal["Variable cost min"])/ _coal["Variable cost delta"] 
 
+    fixed_price = 300 + 15 * 14 + 30
     return coal_prod_2d, price_2d
 
 
@@ -529,14 +529,14 @@ def _(co2_emission_2a, data, sp):
             30,
         )
         for _solution in sp.solve((_supply_eq, _emissions_eq), (_grey_price, _eco_price), dict=True):
-    
+
             _grey = _solution[_grey_price]
             _eco = _solution[_eco_price]
 
             if (_wind_min <= _eco and _eco <= _wind_max) and (300 <= _grey and _grey <= 400):
-    
+
                 # print("valid range", (_wind_min, _wind_max))
-        
+    
                 _eco_demand = (130 + _gas_supply + _wind_supply).subs(_solution)
                 _new_wind = _wind_supply.subs(_solution)
                 _result = (_grey, _eco, _eco_demand, _eco - _grey, _new_wind)

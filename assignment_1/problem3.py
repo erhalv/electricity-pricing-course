@@ -269,19 +269,19 @@ def _(cols, pd, thermal_power_plants):
                 area, cost = thermal_power_plants.loc[_j, ["Area", "Variable cost [x/MWh]"]]
 
                 if area == "East":
-        
-                    production = min(east_load, power_plant_production)
-        
-                    east_load -= production
     
+                    production = min(east_load, power_plant_production)
+    
+                    east_load -= production
+
                     export_production = 0
                     if east_load == 0 and power_plant_production - production > 0 and abs(transmission) < max_transmission and west_load > 0:
                         #print('we are exporting from north to south')
-            
+        
                         export_production = min(west_load, power_plant_production - production, max_transmission - abs(transmission))
                         west_load -= export_production
                         transmission-= export_production
-            
+        
 
                     TOC += (production + export_production ) * cost
                     _vals.append(production + export_production)
@@ -291,16 +291,16 @@ def _(cols, pd, thermal_power_plants):
                     production = min(west_load, power_plant_production)
 
                     west_load -= production
-    
+
                     export_production = 0
-        
+    
                     if west_load == 0 and power_plant_production - production > 0 and abs(transmission) < max_transmission and east_load > 0:
-            
+        
                         #print('we are exporting from west to east')
                         export_production = min(east_load, power_plant_production - production, max_transmission - abs(transmission))
                         east_load -= export_production
                         transmission += export_production
-    
+
                     TOC += (production + export_production ) * cost
                     _vals.append(production + export_production)
                     west_generation += production + export_production

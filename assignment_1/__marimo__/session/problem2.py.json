@@ -8,292 +8,138 @@
     {
       "id": "Hbol",
       "code_hash": "668937288ac3ddc0a76c8c401202745b",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "# Assignment 1\n\nErik Hallberg"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "MJUe",
       "code_hash": "e6fd4712070f22a8c1d848f303faa470",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "## Problem 1 - Frequency control\n### Input / data\n* The power system in Rike can divided into: North, Central and South.\n* Maximal transmission between North and Central: 6000 MW\n* Maximal transmission between Central and South: 3000 MW\n* Normal reserve operating in 49.9 Hz to 50.1 Hz range\n* Disturbance reserve operating in 49.5 Hz to 49.9 Hz range"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "vblA",
       "code_hash": "b3290ac39c75dc599031bca390167d79",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "### 1.a\n>  Study the scenarios in table 2 and compute the forecasted transmission between the areas in\nthe system.\n\nLet $B_i$ be the balance for the area $i$, we calculate the forecasted balance/imbalance as:\n$$\nB_i = G_{i,\\mathrm{planned}} + W_{i,\\mathrm{forecast}} - L_{i,\\mathrm{forecast}},\n$$\nwhere G is the planned base generation, $W_i$ is the forecasted wind generation and $L_i$ is the forecasted load.\n\n$$\nB_N = 9245 + 305 - 4225 = 5325\\text{ MW}\n$$\n\n$$\nB_C = 5575 + 715 - 9715 = -3425\\text{ MW}\n$$\n\n$$\nB_S = 2860 + 890 - 5650 = -1900\\text{ MW}\n$$"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "bkHC",
       "code_hash": "f273cbe310f8259dd60cda09880f82ed",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "This gives the following forecasted transmissions:\n\n$$\nF_{C \\to S} = -B_S = 1900 \\text{ MW}\n$$\n\n$$\nF_{N \\to C} = F_{C \\to S} - B_C = 1900 + 3425 = 5325 \\text{ MW}\n$$"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "lEQa",
       "code_hash": "f65de96c1787f35c7a84f7b77508887d",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "### 1.b, 1.c and 1.d\nFor 1.b - 1.d we are asked to find the largest outage that the system can handle. This was solved by setting up the system in excel and then using goal seek to find the maximum allowed outage.\n\nAn overview of the calculation is described below.\n\nAdd add the outage $O_i$ to the balance\n$$\nB_i = G_{i,\\mathrm{planned}} + W_{i,\\mathrm{actual}} - L_{i,\\mathrm{actual}} - O_i\n$$\nCompute the total deficit:\n$$\nP = -(B_N + B_C + B_S)\n$$"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "PKri",
       "code_hash": "2b4219b56ad48c17b3acd49097a29e50",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "Normal reserve response:\n$$\n\\Delta f_{\\mathrm{normal}} = -\\frac{400}{4000} = -0.1\n$$\nDisturbance reserve response:\n$$\n\\Delta f_{\\mathrm{dist}} = -\\frac{P-400}{3500}\n$$\nCompute balance after reserves response\n$$\n B_i^{\\mathrm{after}} = B_i - R_{i,\\mathrm{normal}} \\Delta f_{\\mathrm{normal}} - R_{i,\\mathrm{dist}} \\Delta f_{\\mathrm{dist}}\n$$\nCompute transmissions:\n$$\nF_{C \\to S} = -B_S^{\\mathrm{after}}\n$$\n$$\nF_{N \\to C} = F_{C \\to S} - B_C^{\\mathrm{after}}\n$$\n\nFinally, we find the maximum $O_i$ where the frequency stays above 49.5 Hz and none of the transmission lines get overloaded."
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "Xref",
       "code_hash": "4d7c5cb5451bdf134a5cb59987f34fad",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "The values for 2.b - 2.c can be found in the table below:\n\n| Part | Outage | Frequency | North \u2192 Central (limit 6000 MW) | Central \u2192 South (limit 3000 MW) |\n|---|---:|---:|---:|---:|\n| b | 1400 MW in North | **49.500 Hz** | 4525 MW | 1550 MW |\n| c | 1412.5 MW in Central  | 49.525 Hz | **6000 MW** | 1575 MW |\n| d | 1230 MW in South | 49.720 Hz | 5805 MW | **3000 MW** |"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "SFPL",
       "code_hash": "98c800b04cf92e7f95239b1df5d4b9e9",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "## Problem 2 - Electricity price and emissions\n### Input / data\n* Land wants to decrease CO2 emissions by 20 % in 5 years\n* Electricty demand will increase from 150 TWh/year to 160 TWh/year"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "BYtC",
       "code_hash": "f305a35a4c4659025402817290972571",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "RGSE",
       "code_hash": "a5cd84b2f485991b694e8909fd6132be",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "Kclp",
       "code_hash": "676989f11fb2db9bc6cbde4d2acb0048",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "### 2.a\n> Consider the existing system (i.e., no new wind power and the demand is 150 TWh). What is the electricity price and how large are the CO2 emissions?\n\nBy looking at the data in Table (3) we see that wind, hydro, nuclear power and coal condensing running at max capacity is enough to supply the demand.\nThe price will therfore be the price of the last coal condensing unit $\\Rightarrow \\lambda = 400$  \u00a4/MWh. Total emission are $20 \\times 1 = 20.0$ Mton/year."
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "emfo",
       "code_hash": "384dd71d768d0c6638edec93ecd9f36b",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "Hstk",
       "code_hash": "fcad3cecbc04176fde76cc55c5d4099c",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "### 2.b\n> Consider the system in five years (i.e., possibility to build new wind power and the demand is 160 TWh) and assume that a CO2 tax is introduced in Land. How high must the tax be in order to reduce the CO2 emissions by 20% compared to the existing system?\n\nWe start by studying the investment cost function for new wind => new wind is function of the electricy price.\nThe investment cost function can be written as\n$$\n    \\text{investment cost}(x) = \\begin{cases}\n        400 + 5x & 0 \\leq x \\leq 10 \\\\\n        300 + 15x & 10 < x \\leq 20\n    \\end{cases}.\n$$"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "nWHF",
       "code_hash": "8192cdeed710a7d7cdc6798409817cdd",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "We can get the generation as a function of the electricity price by adding 30 \u00a4/MWh to the investment cost and then inverting the function:\n$$\n    G_{\\text{new wind}}(\\lambda) = \\begin{cases}\n        \\frac{1}{5} (\\lambda - 430) & 430 \\leq x \\leq 480 \\\\\n         \\frac{1}{15} (\\lambda - 330 ) & 480 < x \\leq 630\n    \\end{cases}.\n$$\n\nWe now solve for the price and CO2 tax in the two price ranges: (430, 480) and (480, 630). Existing wind, Hydro and Nuclear will be running at full capacity giving us in total 130 TWh/year, which mean new solar, coal and gas will supply the remaining 30. We get following two equations for each price range:\n$$\n  \\frac{ \\lambda  - (\\beta_{\\text{coal, min}}^C + \\beta_{\\text{coal}}^E \\tau )}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C} G_{\\text{coal, max}}+\n  \\frac{ \\lambda  - (\\beta_{\\text{gas, min}}^C + \\beta_{\\text{gas}}^E \\tau )}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^C}  G_{\\text{gas, max}} +\n  G_{\\text{new wind}}(\\lambda)\n  = 30,\n$$\n$$\n\\beta_{\\text{coal}}^E  \\frac{ \\lambda  - (\\beta_{\\text{coal, min}}^C + \\beta_{\\text{coal}}^E \\tau )}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^c} G_{\\text{coal, max}}+\n\\beta_{\\text{gas}}^E  \\frac{ \\lambda  - (\\beta_{\\text{gas, min}}^C + \\beta_{\\text{gas}}^E \\tau )}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^c} G_{\\text{gas, max}} = 0.8  \\times 20000\n$$"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "iLit",
       "code_hash": "fc3ab5017dd8083bf8000957f0ab48a1",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "ZHCJ",
       "code_hash": "369f6fa78df31518f041c28779195bb7",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "ROlb",
       "code_hash": "63cd9d66de54f097d63e0e9ce85f0612",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "Solving it in the range (430, 480) does not yield a solution within the assumed range. In the range (480, 630) we get\n\n$$\n\\lambda = 532.5 \\text{ \u00a4/MWh}\n$$\n\n$$\n\\tau = 0.155 \\text{ \u00a4/kg}.\n$$\n13.5 TWh of new wind capacity will be built."
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "qnkX",
       "code_hash": "363d126f00868deef1092294928b8f6a",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "### 2.c\n>Consider the system in five years and design a feebate system that will reduce the CO2 emissions by at least 20% compared to the existing system. Which power sources should be included in the feebate system and which CO2 fee should be paid for emissions?\n\nTo find the parameters for the feebate system we solve the following equations:\n\nDemand and supply equation\n$$\n\\frac{ \\lambda  - (\\beta_{\\text{gas, min}}^C + \\beta_{\\text{gas}}^E \\varphi - \\rho)}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^C} G_{\\text{gas, max}} +\n\\frac{ \\lambda  - (\\beta_{\\text{coal, min}}^C + \\beta_{\\text{coal}}^E \\varphi - \\rho)}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C} G_{\\text{coal, max}} + G_{\\text{new wind}}(\\lambda)= 30,\n$$"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "TqIu",
       "code_hash": "c0e227ea62e39f4f742200a115691cad",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "Feebate payout balance\n$$\n    \\varphi \\big (\\beta_{\\text{gas}}^E  \\frac{ \\lambda  - (\\beta_{\\text{gas, min}}^C + \\beta_{\\text{gas}}^E \\varphi - \\rho)}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^C} G_{\\text{gas, max}}+ \\beta_{\\text{coal}}^E \\frac{ \\lambda  - (\\beta_{\\text{coal, min}}^C + \\beta_{\\text{coal}}^E \\varphi - \\rho)}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C}G_{\\text{coal, max}} \\big) \\\\ = \\rho \\big (\\frac{ \\lambda  - (\\beta_{\\text{gas, min}}^C + \\beta_{\\text{gas}}^E \\varphi - \\rho)}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^C} G_{\\text{gas, max}}+ \\frac{ \\lambda  - (\\beta_{\\text{coal, min}}^C + \\beta_{\\text{coal}}^E \\varphi - \\rho)}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C} G_{\\text{coal, max}}\\big),\n$$"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "Vxnm",
       "code_hash": "bf8b24c3d7b04754be4ed8e41a6f7110",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "DnEU",
       "code_hash": "98d60a8a695889a50d92e1d10b051163",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "Emissions\n$$\n\\beta_{\\text{coal}}^E  \\frac{ \\lambda  - (\\beta_{\\text{coal, min}}^C + \\beta_{\\text{coal}}^E \\varphi - \\rho)}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C} G_{\\text{coal, max}}+ \\beta_{\\text{gas}}^E  \\frac{ \\lambda  - (\\beta_{\\text{gas, min}}^C + \\beta_{\\text{gas}}^E \\varphi - \\rho)}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^C} G_{\\text{gas, max}} = 0.8  \\times 20000\n$$\n\nWe get a solution in the (430, 480) range: \n$$\n    \\lambda = 461.632 \\text{ \u00a4/MWh}\n$$\n$$\n    \\rho = 250.208 \\text{ \u00a4/MWh}\n$$\n$$\n    \\varphi = 0.370 \\text{ \u00a4/kg}\n$$\n\n6.3 TWh of new anual wind capacity will be built."
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "ulZA",
       "code_hash": "856971e8ae2ea0ca0007822c89314cac",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "### 2.d\n>Consider the system in five years and assume that Land would introduce a system of renewable\nauctions for new wind power. The accepted bids will receive a fixed electricity price for the economic life of the wind power plant. The fixed price will be equal to the bid price of the last accepted bid. The difference between the fixed price and the electricity price will be paid for/received by the Landish state. How much new wind power must be procured in the auction in order to reduce the CO2 emissions by at least 20% compared to the existing system?\n\nWe start by solving for the market electricity price by considering the emission limitation:\n$$\n    \\beta_{\\text{coal}}^E  \\frac{ \\lambda  - \\beta_{\\text{coal, min}}^C }{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C} G_{\\text{coal, max}} = 0.8  \\times 20000\n$$"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "ecfG",
-      "code_hash": "dcd03ca70cbd587f4fa0dbdeb9726637",
+      "code_hash": "6d23a035a2c5879cf4b51a5e40c37cf6",
       "outputs": [
         {
           "type": "data",
@@ -311,7 +157,7 @@
         {
           "type": "data",
           "data": {
-            "text/markdown": "Solving this equation, we get $\\lambda = 380.0 \\text{ \u00a4/MWh}.$\nAt this price, the already installed capacity will supply 146.0 TWh/year. This means that the renewable auction have to supply \n14 TWh/year. The minimum fixed price where this will happen is at 540 \u00a4/MWh (by using the investment cost function, see question 2b)."
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Solving this equation, we get <marimo-tex class=\"arithmatex\">||(\\lambda = 380.0 \\text{ \u00a4/MWh}.||)</marimo-tex>\nAt this price, the already installed capacity will supply 146.0 TWh/year. This means that the renewable auction have to supply \n14 TWh/year. The minimum fixed price where this will happen is at 540 \u00a4/MWh (by using the investment cost function, see question 2b).</span></span>"
           }
         }
       ],
@@ -320,79 +166,37 @@
     {
       "id": "ZBYS",
       "code_hash": "905a8cf975ecaeb09c39b40641a004d2",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "### 2.e\n> Consider the system in five years and assume that Land would introduce green certificates for\nwind power. Which quota should be set for the consumers in Land in order to reduce the CO2 emissions\nby at least 20% compared to the existing system. Which penalty fee must be set for consumers who do\nnot have sufficient certificates?\n\nThis can be solved by considering the values from the previous question. We know that the electricity price will be $\\lambda = 380$ \u00a4/MWh and that at this price we are a deficit of 14 TWh/year, to cover this using green cerificates we do the following\n1. Set the green certificate quota to $\\frac{10 + 14}{160} = 0.15 = 15$% (10 TWh from the previously installed wind and 14 TWh from new wind)\n2. Set the price of the green certificate to 540 - 380 = 160 \u00a4/MWh, making the wind investments profitable.\n3. The penalty fee must be greater than 160 \u00a4/MWh."
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "aLJB",
       "code_hash": "c420860824cdacf038b26eb82a24f565",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "### 2.f\n> Consider the system in five years and assume that Land would introduce eco-labelled electricity, which includes all renewable generation, nuclear power and natural gas. How large much the demand for ecolabelled electricity be in order to reduce the CO2 emissions by at least 20% compared to the existing system? How much extra much the environmentally conscious consumers be willing to pay for ecolabelled electricity compared to grey electricity?"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "nHfw",
       "code_hash": "b3dfc8b46f75be3728a47ab25ac573f0",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "To get the grey electricty ($\\lambda_g$) price and eco-friendly electricity ($\\lambda_r$) price we solve the following equations in the following price ranges:\n1. $\\lambda_r$ in the range (430, 480) and $\\lambda_g$ in the range (300, 400)\n2. $\\lambda_r$ in the range (480, 630) and $\\lambda_g$ in the range (300, 400)\n\n$$\n  \\frac{ \\lambda_g  - \\beta_{\\text{coal, min}}^C}{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^C}  G_{\\text{coal, max}} +\n  \\frac{ \\lambda_r  - \\beta_{\\text{gas, min}}^C}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^C}  G_{\\text{gas, max}} +\n  G_{\\text{new wind}}(\\lambda_r)\n  = 30,\n$$\n$$\n\\beta_{\\text{coal}}^E  \\frac{ \\lambda_g - \\beta_{\\text{coal, min}}^C }{\\beta_{\\text{coal, max}}^C - \\beta_{\\text{coal, min}}^c} G_{\\text{coal, max}}+\n\\beta_{\\text{gas}}^E  \\frac{ \\lambda_r  - \\beta_{\\text{gas, min}}^C}{\\beta_{\\text{gas, max}}^C - \\beta_{\\text{gas, min}}^c} G_{\\text{gas, max}} = 0.8  \\times 20000,\n$$"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "xXTn",
       "code_hash": "ae6bfae7208ea6fce9f3c0cb8f086c6e",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "AjVT",
       "code_hash": "a6c7e6cc91f9dea08b3f96d98acca42b",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "We get one valid solution in the range (480, 630). The price of the eco-friendly electricity need to be $\\lambda_r = 486.00$ and the grey electricty $\\lambda_g = 362.00$. The demand for eco-friendly electricity need be 147.60 TWh/year, which is 92 % of total demand (high).\n\nNew wind generation is 10.4 TWh/year."
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "pHFh",
       "code_hash": "29fff5da9b423e52241f89eebb59d3ae",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "### 2.g and 2.h\n> Compile the results of questions b\u2013f in a table showing the electricity price, other state or consumer costs or income (such as the income of the CO2 tax) and the amount of new wind power that\nwould be built.\n\n>Which of the alternatives above would you recommend in order to reduce the CO2 emissions in\nLand?"
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -402,7 +206,7 @@
         {
           "type": "data",
           "data": {
-            "text/markdown": "| Part and policy | Electricity price (\u00a4/MWh) | Other state or consumer costs or income | New wind (TWh/year) |\n| --- | ---: | --- | ---: |\n| 2.b CO\u2082 tax | 532.5 | CO\u2082 tax rate of 0.155 \u00a4/kg. Annual state tax revenue of 2.48 billion \u00a4 | 13.5 | \n| 2.c Feebate | 461.632 | CO\u2082 fee of 0.370 \u00a4/kg and rebate of 250.208 \u00a4/MWh for participating generators | 6.3 |\n| 2.d Renewable auction | 380 | Fixed auction price of 540 \u00a4/MWh. Annual state payment of 2.24 billion \u00a4 to auction winners | 14 |\n| 2.e Green certificates | 380 | Consumer quota of 15%, certificate price of 160 \u00a4 per certificate, and penalty above 160 \u00a4 per missing certificate | 14 |\n| 2.f Eco-labelled electricity | 362 (grey), 486 (eco-labelled) | Eco-labelled consumers pay a premium of 124 \u00a4/MWh, and demand would need to be 92 % of total demand | 10.4  |"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><table>\n<thead>\n<tr>\n<th>Part and policy</th>\n<th style=\"text-align: right;\">Electricity price (\u00a4/MWh)</th>\n<th>Other state or consumer costs or income</th>\n<th style=\"text-align: right;\">New wind (TWh/year)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2.b CO\u2082 tax</td>\n<td style=\"text-align: right;\">532.5</td>\n<td>CO\u2082 tax rate of 0.155 \u00a4/kg. Annual state tax revenue of 2.48 billion \u00a4</td>\n<td style=\"text-align: right;\">13.5</td>\n</tr>\n<tr>\n<td>2.c Feebate</td>\n<td style=\"text-align: right;\">461.632</td>\n<td>CO\u2082 fee of 0.370 \u00a4/kg and rebate of 250.208 \u00a4/MWh for participating generators</td>\n<td style=\"text-align: right;\">6.3</td>\n</tr>\n<tr>\n<td>2.d Renewable auction</td>\n<td style=\"text-align: right;\">380</td>\n<td>Fixed auction price of 540 \u00a4/MWh. Annual state payment of 2.24 billion \u00a4 to auction winners</td>\n<td style=\"text-align: right;\">14</td>\n</tr>\n<tr>\n<td>2.e Green certificates</td>\n<td style=\"text-align: right;\">380</td>\n<td>Consumer quota of 15%, certificate price of 160 \u00a4 per certificate, and penalty above 160 \u00a4 per missing certificate</td>\n<td style=\"text-align: right;\">14</td>\n</tr>\n<tr>\n<td>2.f Eco-labelled electricity</td>\n<td style=\"text-align: right;\">362 (grey), 486 (eco-labelled)</td>\n<td>Eco-labelled consumers pay a premium of 124 \u00a4/MWh, and demand would need to be 92 % of total demand</td>\n<td style=\"text-align: right;\">10.4</td>\n</tr>\n</tbody>\n</table></span>"
           }
         }
       ],
@@ -411,14 +215,7 @@
     {
       "id": "aqbW",
       "code_hash": "399b29ef7fa8d31652fa84ca1faa7b08",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/markdown": "**Suggestion:** Green certificates.\n\nI would choose green certificates for Land because they reduce CO2 emissions by 20% without requiring state financing. A quota of 15% means that 14 TWh/year of new wind power will be built. The cost is shared by all consumers and adds 24 \u00a4/MWh to the electricity price on average. One drawback is that consumers also pay for certificates from existing wind power. I would still choose green certificates because the quota creates demand for new wind power even if few consumers are willing to pay extra for eco-labelled electricity."
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     }
   ]

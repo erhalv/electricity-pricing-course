@@ -36,7 +36,8 @@
       {}
     ],
     "deck": {
-      "verticalAlign": "top"
+      "verticalAlign": "top",
+      "transition": "none"
     }
   }
 }

@@ -8,7 +8,14 @@
     {
       "id": "Hbol",
       "code_hash": "b03ae3d1a8c7e35b57a5d71425064bb8",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -26,19 +33,40 @@
     {
       "id": "bkHC",
       "code_hash": "c194b7496c53166346f3c8a12885e611",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
       "id": "lEQa",
       "code_hash": "1d10cfcabf463d639094086a017c4ab9",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
       "id": "PKri",
       "code_hash": "ff812c6c70d5b7fe42c6a4afe4a5931a",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -48,39 +76,67 @@
       "console": []
     },
     {
-      "id": "emfo",
+      "id": "SFPL",
       "code_hash": "93e9cabb8a64e368ab50d4c7ac84a205",
       "outputs": [],
       "console": []
     },
     {
-      "id": "Hstk",
+      "id": "BYtC",
       "code_hash": "983db36b244c265ede990b9e500533f6",
       "outputs": [],
       "console": []
     },
     {
-      "id": "SFPL",
-      "code_hash": "a98618149aac12068a95268f135ad75a",
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "BYtC",
-      "code_hash": "e0930a0a7b4a9f3f5af2d54dff043d2b",
-      "outputs": [],
-      "console": []
-    },
-    {
       "id": "RGSE",
-      "code_hash": "a054a0175d11786288caeeb76c7e1200",
-      "outputs": [],
+      "code_hash": "b8563ed5c66f19fff1714833d7e532f5",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
       "id": "Kclp",
+      "code_hash": "e0930a0a7b4a9f3f5af2d54dff043d2b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "a054a0175d11786288caeeb76c7e1200",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Results from the simulation based on the 5 given scenarios (max transmission = 1500 MW): </span>\n<div style='zoom:70%;width:fit-content'><marimo-ui-element object-id='emfo-0' random-id='fcc315a1-04f2-510f-5636-9b9ca8331dd2'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Scenario&#92;&quot;:1,&#92;&quot;TOC&#92;&quot;:657761.1111111112,&#92;&quot;ENS&#92;&quot;:0.0,&#92;&quot;Transmission&#92;&quot;:-158.7215555555556,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:1200.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:400.0,&#92;&quot;Plant 5&#92;&quot;:500.0,&#92;&quot;Plant 6&#92;&quot;:300.0,&#92;&quot;Plant 7&#92;&quot;:127.88888888888937},{&#92;&quot;Scenario&#92;&quot;:2,&#92;&quot;TOC&#92;&quot;:213561.11111111112,&#92;&quot;ENS&#92;&quot;:0.0,&#92;&quot;Transmission&#92;&quot;:-474.93600000000004,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:850.5555555555555,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:0.0},{&#92;&quot;Scenario&#92;&quot;:3,&#92;&quot;TOC&#92;&quot;:614766.6666666669,&#92;&quot;ENS&#92;&quot;:0.0,&#92;&quot;Transmission&#92;&quot;:-57.93399999999974,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:1200.0,&#92;&quot;Plant 3&#92;&quot;:400.0,&#92;&quot;Plant 4&#92;&quot;:400.0,&#92;&quot;Plant 5&#92;&quot;:500.0,&#92;&quot;Plant 6&#92;&quot;:14.444444444444912,&#92;&quot;Plant 7&#92;&quot;:0.0},{&#92;&quot;Scenario&#92;&quot;:4,&#92;&quot;TOC&#92;&quot;:397280.0000000001,&#92;&quot;ENS&#92;&quot;:0.0,&#92;&quot;Transmission&#92;&quot;:-19.32000000000005,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:1200.0,&#92;&quot;Plant 3&#92;&quot;:400.0,&#92;&quot;Plant 4&#92;&quot;:176.00000000000034,&#92;&quot;Plant 5&#92;&quot;:0.0,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:0.0},{&#92;&quot;Scenario&#92;&quot;:5,&#92;&quot;TOC&#92;&quot;:992000.0,&#92;&quot;ENS&#92;&quot;:705.0,&#92;&quot;Transmission&#92;&quot;:709.0840000000001,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:400.0,&#92;&quot;Plant 4&#92;&quot;:400.0,&#92;&quot;Plant 5&#92;&quot;:500.0,&#92;&quot;Plant 6&#92;&quot;:300.0,&#92;&quot;Plant 7&#92;&quot;:300.0}&#93;&quot;' data-total-rows='5' data-total-columns='10' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;TOC&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;ENS&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Transmission&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 1&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 2&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 3&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 4&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 5&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 6&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 7&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Scenario&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></div>\n<div style='zoom:70%;width:fit-content'><marimo-ui-element object-id='emfo-1' random-id='e0b847d9-7fbc-6a40-b36c-b6f7c8dc8cf3'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Scenario&#92;&quot;:1,&#92;&quot;Plant 8&#92;&quot;:0.0,&#92;&quot;Plant 9&#92;&quot;:0.0,&#92;&quot;Plant 10&#92;&quot;:0.0,&#92;&quot;East load&#92;&quot;:2769.1673333333338,&#92;&quot;West load&#92;&quot;:966.3882222222222,&#92;&quot;Wind generation&#92;&quot;:7.666666666666673,&#92;&quot;West generation&#92;&quot;:807.6666666666667,&#92;&quot;East generation&#92;&quot;:2927.8888888888896,&#92;&quot;LOLO&#92;&quot;:false},{&#92;&quot;Scenario&#92;&quot;:2,&#92;&quot;Plant 8&#92;&quot;:0.0,&#92;&quot;Plant 9&#92;&quot;:0.0,&#92;&quot;Plant 10&#92;&quot;:0.0,&#92;&quot;East load&#92;&quot;:1575.6195555555555,&#92;&quot;West load&#92;&quot;:659.936,&#92;&quot;Wind generation&#92;&quot;:184.99999999999997,&#92;&quot;West generation&#92;&quot;:184.99999999999997,&#92;&quot;East generation&#92;&quot;:2050.5555555555557,&#92;&quot;LOLO&#92;&quot;:false},{&#92;&quot;Scenario&#92;&quot;:3,&#92;&quot;Plant 8&#92;&quot;:0.0,&#92;&quot;Plant 9&#92;&quot;:0.0,&#92;&quot;Plant 10&#92;&quot;:0.0,&#92;&quot;East load&#92;&quot;:2742.0660000000003,&#92;&quot;West load&#92;&quot;:1149.0451111111113,&#92;&quot;Wind generation&#92;&quot;:176.66666666666666,&#92;&quot;West generation&#92;&quot;:1091.1111111111113,&#92;&quot;East generation&#92;&quot;:2800.0,&#92;&quot;LOLO&#92;&quot;:false},{&#92;&quot;Scenario&#92;&quot;:4,&#92;&quot;Plant 8&#92;&quot;:0.0,&#92;&quot;Plant 9&#92;&quot;:0.0,&#92;&quot;Plant 10&#92;&quot;:0.0,&#92;&quot;East load&#92;&quot;:2556.6800000000003,&#92;&quot;West load&#92;&quot;:663.32,&#92;&quot;Wind generation&#92;&quot;:244.0,&#92;&quot;West generation&#92;&quot;:644.0,&#92;&quot;East generation&#92;&quot;:2576.0000000000005,&#92;&quot;LOLO&#92;&quot;:false},{&#92;&quot;Scenario&#92;&quot;:5,&#92;&quot;Plant 8&#92;&quot;:400.0,&#92;&quot;Plant 9&#92;&quot;:350.0,&#92;&quot;Plant 10&#92;&quot;:0.0,&#92;&quot;East load&#92;&quot;:3714.0840000000003,&#92;&quot;West load&#92;&quot;:1265.916,&#92;&quot;Wind generation&#92;&quot;:425.0,&#92;&quot;West generation&#92;&quot;:1975.0,&#92;&quot;East generation&#92;&quot;:2300.0,&#92;&quot;LOLO&#92;&quot;:true}&#93;&quot;' data-total-rows='5' data-total-columns='9' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Plant 8&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 9&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 10&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;East load&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;West load&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Wind generation&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;West generation&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;East generation&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;LOLO&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Scenario&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></div>\n\n<ul>\n<li>ETOC = 575073.778 \u00a4/h = 5.038 bn \u00a4 /year</li>\n<li>LOLP = 20.0 %</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Hstk",
       "code_hash": "ffb20bf24c43c0f8a6d3ab82bdabd931",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -92,17 +148,11 @@
     {
       "id": "iLit",
       "code_hash": "0562796b4ed567494dd51fccf22e0983",
-      "outputs": [],
-      "console": []
-    },
-    {
-      "id": "DnIQ",
-      "code_hash": "92761f32d11548a3c1615781eb7d60b7",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The values for the 100 scenarios was generated by <code>numpy</code> using <code>seed = 1904</code>. The table below shows a subset of the values from the 5 first scenarios.\n<marimo-ui-element object-id='DnIQ-0' random-id='04c60a00-18f2-eea7-8ea9-9b0627dcbb39'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Scenario&#92;&quot;:1,&#92;&quot;Wind power&#92;&quot;:0.674557578524919,&#92;&quot;Plant 1&#92;&quot;:0.243604456940953,&#92;&quot;Plant 2&#92;&quot;:0.0022888142429247083,&#92;&quot;Plant 3&#92;&quot;:0.4469829365771695,&#92;&quot;Plant 4&#92;&quot;:0.5974648499459584},{&#92;&quot;Scenario&#92;&quot;:2,&#92;&quot;Wind power&#92;&quot;:0.7995785890084096,&#92;&quot;Plant 1&#92;&quot;:0.45038807068172215,&#92;&quot;Plant 2&#92;&quot;:0.07330274642092982,&#92;&quot;Plant 3&#92;&quot;:0.3507578717692903,&#92;&quot;Plant 4&#92;&quot;:0.8581550169850249},{&#92;&quot;Scenario&#92;&quot;:3,&#92;&quot;Wind power&#92;&quot;:0.061555287648984214,&#92;&quot;Plant 1&#92;&quot;:0.40636634323166165,&#92;&quot;Plant 2&#92;&quot;:0.1510909024237722,&#92;&quot;Plant 3&#92;&quot;:0.7038071227704013,&#92;&quot;Plant 4&#92;&quot;:0.8795335773076148},{&#92;&quot;Scenario&#92;&quot;:4,&#92;&quot;Wind power&#92;&quot;:0.3011984067478263,&#92;&quot;Plant 1&#92;&quot;:0.0099706984152802,&#92;&quot;Plant 2&#92;&quot;:0.506309867959789,&#92;&quot;Plant 3&#92;&quot;:0.4930253587951162,&#92;&quot;Plant 4&#92;&quot;:0.005804252878369609},{&#92;&quot;Scenario&#92;&quot;:5,&#92;&quot;Wind power&#92;&quot;:0.9933415877447545,&#92;&quot;Plant 1&#92;&quot;:0.3830097424926936,&#92;&quot;Plant 2&#92;&quot;:0.753772530461323,&#92;&quot;Plant 3&#92;&quot;:0.7231428797797067,&#92;&quot;Plant 4&#92;&quot;:0.9393571206313508}&#93;&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Wind power&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 1&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 2&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 3&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 4&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Scenario&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></span>\n<span class=\"paragraph\">After applying the inverse duration curves: \n<marimo-ui-element object-id='DnIQ-1' random-id='fb32ba56-185d-8042-4fcd-6a4764fa9194'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Scenario&#92;&quot;:1,&#92;&quot;Wind power generation&#92;&quot;:108.4808071583603,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:1200.0,&#92;&quot;Plant 3&#92;&quot;:400.0,&#92;&quot;Plant 4&#92;&quot;:400.0},{&#92;&quot;Scenario&#92;&quot;:2,&#92;&quot;Wind power generation&#92;&quot;:66.80713699719679,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:1200.0,&#92;&quot;Plant 3&#92;&quot;:400.0,&#92;&quot;Plant 4&#92;&quot;:400.0},{&#92;&quot;Scenario&#92;&quot;:3,&#92;&quot;Wind power generation&#92;&quot;:407.6670685265237,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:1200.0,&#92;&quot;Plant 3&#92;&quot;:400.0,&#92;&quot;Plant 4&#92;&quot;:400.0},{&#92;&quot;Scenario&#92;&quot;:4,&#92;&quot;Wind power generation&#92;&quot;:249.40079662608687,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:1200.0,&#92;&quot;Plant 3&#92;&quot;:400.0,&#92;&quot;Plant 4&#92;&quot;:400.0},{&#92;&quot;Scenario&#92;&quot;:5,&#92;&quot;Wind power generation&#92;&quot;:2.219470751748516,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:1200.0,&#92;&quot;Plant 3&#92;&quot;:400.0,&#92;&quot;Plant 4&#92;&quot;:400.0}&#93;&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Wind power generation&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 1&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 2&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 3&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 4&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Scenario&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></span></span>"
+            "text/plain": ""
           }
         }
       ],
@@ -110,6 +160,19 @@
     },
     {
       "id": "ZHCJ",
+      "code_hash": "92761f32d11548a3c1615781eb7d60b7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">The values for the 100 scenarios was generated by <code>numpy</code> using <code>seed = 1904</code>. The table below shows a subset of the values from the 5 first scenarios.\n<marimo-ui-element object-id='ZHCJ-0' random-id='1c901eec-6e8b-c123-9dff-4cbc547a5266'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Scenario&#92;&quot;:1,&#92;&quot;Wind power&#92;&quot;:0.674557578524919,&#92;&quot;Plant 1&#92;&quot;:0.243604456940953,&#92;&quot;Plant 2&#92;&quot;:0.0022888142429247083,&#92;&quot;Plant 3&#92;&quot;:0.4469829365771695,&#92;&quot;Plant 4&#92;&quot;:0.5974648499459584},{&#92;&quot;Scenario&#92;&quot;:2,&#92;&quot;Wind power&#92;&quot;:0.7995785890084096,&#92;&quot;Plant 1&#92;&quot;:0.45038807068172215,&#92;&quot;Plant 2&#92;&quot;:0.07330274642092982,&#92;&quot;Plant 3&#92;&quot;:0.3507578717692903,&#92;&quot;Plant 4&#92;&quot;:0.8581550169850249},{&#92;&quot;Scenario&#92;&quot;:3,&#92;&quot;Wind power&#92;&quot;:0.061555287648984214,&#92;&quot;Plant 1&#92;&quot;:0.40636634323166165,&#92;&quot;Plant 2&#92;&quot;:0.1510909024237722,&#92;&quot;Plant 3&#92;&quot;:0.7038071227704013,&#92;&quot;Plant 4&#92;&quot;:0.8795335773076148},{&#92;&quot;Scenario&#92;&quot;:4,&#92;&quot;Wind power&#92;&quot;:0.3011984067478263,&#92;&quot;Plant 1&#92;&quot;:0.0099706984152802,&#92;&quot;Plant 2&#92;&quot;:0.506309867959789,&#92;&quot;Plant 3&#92;&quot;:0.4930253587951162,&#92;&quot;Plant 4&#92;&quot;:0.005804252878369609},{&#92;&quot;Scenario&#92;&quot;:5,&#92;&quot;Wind power&#92;&quot;:0.9933415877447545,&#92;&quot;Plant 1&#92;&quot;:0.3830097424926936,&#92;&quot;Plant 2&#92;&quot;:0.753772530461323,&#92;&quot;Plant 3&#92;&quot;:0.7231428797797067,&#92;&quot;Plant 4&#92;&quot;:0.9393571206313508}&#93;&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Wind power&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 1&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 2&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 3&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 4&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Scenario&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></span>\n<span class=\"paragraph\">After applying the inverse duration curves: \n<marimo-ui-element object-id='ZHCJ-1' random-id='bfcedd7e-4703-18cd-0336-6e87982760d0'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Scenario&#92;&quot;:1,&#92;&quot;Wind power generation&#92;&quot;:108.4808071583603,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:1200.0,&#92;&quot;Plant 3&#92;&quot;:400.0,&#92;&quot;Plant 4&#92;&quot;:400.0},{&#92;&quot;Scenario&#92;&quot;:2,&#92;&quot;Wind power generation&#92;&quot;:66.80713699719679,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:1200.0,&#92;&quot;Plant 3&#92;&quot;:400.0,&#92;&quot;Plant 4&#92;&quot;:400.0},{&#92;&quot;Scenario&#92;&quot;:3,&#92;&quot;Wind power generation&#92;&quot;:407.6670685265237,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:1200.0,&#92;&quot;Plant 3&#92;&quot;:400.0,&#92;&quot;Plant 4&#92;&quot;:400.0},{&#92;&quot;Scenario&#92;&quot;:4,&#92;&quot;Wind power generation&#92;&quot;:249.40079662608687,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:1200.0,&#92;&quot;Plant 3&#92;&quot;:400.0,&#92;&quot;Plant 4&#92;&quot;:400.0},{&#92;&quot;Scenario&#92;&quot;:5,&#92;&quot;Wind power generation&#92;&quot;:2.219470751748516,&#92;&quot;Plant 1&#92;&quot;:1200.0,&#92;&quot;Plant 2&#92;&quot;:1200.0,&#92;&quot;Plant 3&#92;&quot;:400.0,&#92;&quot;Plant 4&#92;&quot;:400.0}&#93;&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Wind power generation&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 1&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 2&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 3&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 4&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Scenario&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ROlb",
       "code_hash": "0df8f34199e04e09569eb12a01dcbf37",
       "outputs": [
         {
@@ -122,7 +185,7 @@
       "console": []
     },
     {
-      "id": "ROlb",
+      "id": "qnkX",
       "code_hash": "552247440aeb2f2d0544abeae157940d",
       "outputs": [
         {
@@ -148,7 +211,7 @@
       "console": []
     },
     {
-      "id": "VFck",
+      "id": "Vxnm",
       "code_hash": "f34f0a6c21ee6934cc5ef930cb80c012",
       "outputs": [
         {
@@ -161,20 +224,20 @@
       "console": []
     },
     {
-      "id": "Vxnm",
+      "id": "DnEU",
       "code_hash": "d79e225c82615e4f87be04ba084a2053",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"3c\">3.c</h3>\n<blockquote>\n<span class=\"paragraph\">Is it possible to determine which power plants in Mark that causes the largest expected emissions from 100 samples?</span>\n</blockquote>\n<span class=\"paragraph\">To do this, we start by calculating the emssions for each power plant in the simulations. For scenario i and power plant j:</span>\n<marimo-tex class=\"arithmatex\">||[\n    \\text{CO2 emissions}_{i,j} = G_{i,j} \\beta^E_j,\n||]</marimo-tex><span class=\"paragraph\">where <marimo-tex class=\"arithmatex\">||(G_{i,j}||)</marimo-tex> is the generation of power plant j in scenario i and <marimo-tex class=\"arithmatex\">||(\\beta^E_j||)</marimo-tex> is the emissions for power plant j. Values from the first 5 scenarios from the first 5 power plants are shown in the table below.</span>\n<span class=\"paragraph\"><marimo-ui-element object-id='Vxnm-0' random-id='dbaef42d-9601-0f81-a6c0-f8422c988869'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Scenario&#92;&quot;:1,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0},{&#92;&quot;Scenario&#92;&quot;:2,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0},{&#92;&quot;Scenario&#92;&quot;:3,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0},{&#92;&quot;Scenario&#92;&quot;:4,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:376000.0,&#92;&quot;Plant 5&#92;&quot;:395962.7935265021},{&#92;&quot;Scenario&#92;&quot;:5,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0}&#93;&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Plant 1&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 2&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 3&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 4&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 5&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Scenario&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></span></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"3c\">3.c</h3>\n<blockquote>\n<span class=\"paragraph\">Is it possible to determine which power plants in Mark that causes the largest expected emissions from 100 samples?</span>\n</blockquote>\n<span class=\"paragraph\">To do this, we start by calculating the emssions for each power plant in the simulations. For scenario i and power plant j:</span>\n<marimo-tex class=\"arithmatex\">||[\n    \\text{CO2 emissions}_{i,j} = G_{i,j} \\beta^E_j,\n||]</marimo-tex><span class=\"paragraph\">where <marimo-tex class=\"arithmatex\">||(G_{i,j}||)</marimo-tex> is the generation of power plant j in scenario i and <marimo-tex class=\"arithmatex\">||(\\beta^E_j||)</marimo-tex> is the emissions for power plant j. Values from the first 5 scenarios from the first 5 power plants are shown in the table below.</span>\n<span class=\"paragraph\"><marimo-ui-element object-id='DnEU-0' random-id='1bef6282-1e83-21fb-f035-5ad17bef6255'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Scenario&#92;&quot;:1,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0},{&#92;&quot;Scenario&#92;&quot;:2,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0},{&#92;&quot;Scenario&#92;&quot;:3,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0},{&#92;&quot;Scenario&#92;&quot;:4,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:376000.0,&#92;&quot;Plant 5&#92;&quot;:395962.7935265021},{&#92;&quot;Scenario&#92;&quot;:5,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:0.0}&#93;&quot;' data-total-rows='5' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Plant 1&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 2&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 3&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 4&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;,&#91;&quot;Plant 5&quot;,&#91;&quot;string&quot;,&quot;object&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='false' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Scenario&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></span></span>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "DnEU",
+      "id": "ulZA",
       "code_hash": "33e1cc18d96d12fbc1c06fb6604bfa88",
       "outputs": [
         {
@@ -187,7 +250,7 @@
       "console": []
     },
     {
-      "id": "ulZA",
+      "id": "ecfG",
       "code_hash": "c73c9916d45a749b8baa5b26da80041b",
       "outputs": [
         {
@@ -200,32 +263,26 @@
       "console": []
     },
     {
-      "id": "ZCmQ",
+      "id": "Pvdt",
       "code_hash": "cd5b951d212f9b7b005e77e9889e09e4",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">From this we can calculate the difference in emissions between all power plants for all scenarios: </span>\n<marimo-tex class=\"arithmatex\">||[\n    \\Delta \\text{Emissions}_{m,i,j} = G_{m,i} \\beta^E_i  - G_{m,j} \\beta^E_j,\n||]</marimo-tex><span class=\"paragraph\">where <marimo-tex class=\"arithmatex\">||(m||)</marimo-tex> is the scenario, and <marimo-tex class=\"arithmatex\">||(i||)</marimo-tex> and <marimo-tex class=\"arithmatex\">||(j||)</marimo-tex> represents power plants. The mean difference over the simulations between all power plants can be found in the table below:</span>\n<div style='zoom:60%;width:fit-content'><marimo-ui-element object-id='ZCmQ-0' random-id='78dd3fcd-e40b-7560-5247-893e864ea023'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 1&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:-170902.402,&#92;&quot;Plant 5&#92;&quot;:-177630.601,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:-19970.575,&#92;&quot;Plant 8&#92;&quot;:-21261.557,&#92;&quot;Plant 9&#92;&quot;:-8211.416,&#92;&quot;Plant 10&#92;&quot;:-7846.106},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 2&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:-170902.402,&#92;&quot;Plant 5&#92;&quot;:-177630.601,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:-19970.575,&#92;&quot;Plant 8&#92;&quot;:-21261.557,&#92;&quot;Plant 9&#92;&quot;:-8211.416,&#92;&quot;Plant 10&#92;&quot;:-7846.106},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 3&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:-170902.402,&#92;&quot;Plant 5&#92;&quot;:-177630.601,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:-19970.575,&#92;&quot;Plant 8&#92;&quot;:-21261.557,&#92;&quot;Plant 9&#92;&quot;:-8211.416,&#92;&quot;Plant 10&#92;&quot;:-7846.106},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 4&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:170902.402,&#92;&quot;Plant 2&#92;&quot;:170902.402,&#92;&quot;Plant 3&#92;&quot;:170902.402,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:-6728.199,&#92;&quot;Plant 6&#92;&quot;:170902.402,&#92;&quot;Plant 7&#92;&quot;:150931.827,&#92;&quot;Plant 8&#92;&quot;:149640.844,&#92;&quot;Plant 9&#92;&quot;:162690.986,&#92;&quot;Plant 10&#92;&quot;:163056.296},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 5&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:177630.601,&#92;&quot;Plant 2&#92;&quot;:177630.601,&#92;&quot;Plant 3&#92;&quot;:177630.601,&#92;&quot;Plant 4&#92;&quot;:6728.199,&#92;&quot;Plant 5&#92;&quot;:0.0,&#92;&quot;Plant 6&#92;&quot;:177630.601,&#92;&quot;Plant 7&#92;&quot;:157660.027,&#92;&quot;Plant 8&#92;&quot;:156369.044,&#92;&quot;Plant 9&#92;&quot;:169419.185,&#92;&quot;Plant 10&#92;&quot;:169784.495},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 6&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:-170902.402,&#92;&quot;Plant 5&#92;&quot;:-177630.601,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:-19970.575,&#92;&quot;Plant 8&#92;&quot;:-21261.557,&#92;&quot;Plant 9&#92;&quot;:-8211.416,&#92;&quot;Plant 10&#92;&quot;:-7846.106},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 7&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:19970.575,&#92;&quot;Plant 2&#92;&quot;:19970.575,&#92;&quot;Plant 3&#92;&quot;:19970.575,&#92;&quot;Plant 4&#92;&quot;:-150931.827,&#92;&quot;Plant 5&#92;&quot;:-157660.027,&#92;&quot;Plant 6&#92;&quot;:19970.575,&#92;&quot;Plant 7&#92;&quot;:0.0,&#92;&quot;Plant 8&#92;&quot;:-1290.983,&#92;&quot;Plant 9&#92;&quot;:11759.158,&#92;&quot;Plant 10&#92;&quot;:12124.469},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 8&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:21261.557,&#92;&quot;Plant 2&#92;&quot;:21261.557,&#92;&quot;Plant 3&#92;&quot;:21261.557,&#92;&quot;Plant 4&#92;&quot;:-149640.844,&#92;&quot;Plant 5&#92;&quot;:-156369.044,&#92;&quot;Plant 6&#92;&quot;:21261.557,&#92;&quot;Plant 7&#92;&quot;:1290.983,&#92;&quot;Plant 8&#92;&quot;:0.0,&#92;&quot;Plant 9&#92;&quot;:13050.141,&#92;&quot;Plant 10&#92;&quot;:13415.451},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 9&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:8211.416,&#92;&quot;Plant 2&#92;&quot;:8211.416,&#92;&quot;Plant 3&#92;&quot;:8211.416,&#92;&quot;Plant 4&#92;&quot;:-162690.986,&#92;&quot;Plant 5&#92;&quot;:-169419.185,&#92;&quot;Plant 6&#92;&quot;:8211.416,&#92;&quot;Plant 7&#92;&quot;:-11759.158,&#92;&quot;Plant 8&#92;&quot;:-13050.141,&#92;&quot;Plant 9&#92;&quot;:0.0,&#92;&quot;Plant 10&#92;&quot;:365.31},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 10&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:7846.106,&#92;&quot;Plant 2&#92;&quot;:7846.106,&#92;&quot;Plant 3&#92;&quot;:7846.106,&#92;&quot;Plant 4&#92;&quot;:-163056.296,&#92;&quot;Plant 5&#92;&quot;:-169784.495,&#92;&quot;Plant 6&#92;&quot;:7846.106,&#92;&quot;Plant 7&#92;&quot;:-12124.469,&#92;&quot;Plant 8&#92;&quot;:-13415.451,&#92;&quot;Plant 9&#92;&quot;:-365.31,&#92;&quot;Plant 10&#92;&quot;:0.0}&#93;&quot;' data-total-rows='10' data-total-columns='10' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Plant 1&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 2&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 3&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 4&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 5&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 6&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 7&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 8&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 9&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 10&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Plant&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></div></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">From this we can calculate the difference in emissions between all power plants for all scenarios: </span>\n<marimo-tex class=\"arithmatex\">||[\n    \\Delta \\text{Emissions}_{m,i,j} = G_{m,i} \\beta^E_i  - G_{m,j} \\beta^E_j,\n||]</marimo-tex><span class=\"paragraph\">where <marimo-tex class=\"arithmatex\">||(m||)</marimo-tex> is the scenario, and <marimo-tex class=\"arithmatex\">||(i||)</marimo-tex> and <marimo-tex class=\"arithmatex\">||(j||)</marimo-tex> represents power plants. The mean difference over the simulations between all power plants can be found in the table below:</span>\n<div style='zoom:60%;width:fit-content'><marimo-ui-element object-id='Pvdt-0' random-id='6d485714-b297-1702-baff-be699855f3f5'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 1&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:-170902.4,&#92;&quot;Plant 5&#92;&quot;:-177630.6,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:-19970.6,&#92;&quot;Plant 8&#92;&quot;:-21261.6,&#92;&quot;Plant 9&#92;&quot;:-8211.4,&#92;&quot;Plant 10&#92;&quot;:-7846.1},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 2&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:-170902.4,&#92;&quot;Plant 5&#92;&quot;:-177630.6,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:-19970.6,&#92;&quot;Plant 8&#92;&quot;:-21261.6,&#92;&quot;Plant 9&#92;&quot;:-8211.4,&#92;&quot;Plant 10&#92;&quot;:-7846.1},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 3&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:-170902.4,&#92;&quot;Plant 5&#92;&quot;:-177630.6,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:-19970.6,&#92;&quot;Plant 8&#92;&quot;:-21261.6,&#92;&quot;Plant 9&#92;&quot;:-8211.4,&#92;&quot;Plant 10&#92;&quot;:-7846.1},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 4&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:170902.4,&#92;&quot;Plant 2&#92;&quot;:170902.4,&#92;&quot;Plant 3&#92;&quot;:170902.4,&#92;&quot;Plant 4&#92;&quot;:0.0,&#92;&quot;Plant 5&#92;&quot;:-6728.2,&#92;&quot;Plant 6&#92;&quot;:170902.4,&#92;&quot;Plant 7&#92;&quot;:150931.8,&#92;&quot;Plant 8&#92;&quot;:149640.8,&#92;&quot;Plant 9&#92;&quot;:162691.0,&#92;&quot;Plant 10&#92;&quot;:163056.3},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 5&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:177630.6,&#92;&quot;Plant 2&#92;&quot;:177630.6,&#92;&quot;Plant 3&#92;&quot;:177630.6,&#92;&quot;Plant 4&#92;&quot;:6728.2,&#92;&quot;Plant 5&#92;&quot;:0.0,&#92;&quot;Plant 6&#92;&quot;:177630.6,&#92;&quot;Plant 7&#92;&quot;:157660.0,&#92;&quot;Plant 8&#92;&quot;:156369.0,&#92;&quot;Plant 9&#92;&quot;:169419.2,&#92;&quot;Plant 10&#92;&quot;:169784.5},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 6&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:0.0,&#92;&quot;Plant 2&#92;&quot;:0.0,&#92;&quot;Plant 3&#92;&quot;:0.0,&#92;&quot;Plant 4&#92;&quot;:-170902.4,&#92;&quot;Plant 5&#92;&quot;:-177630.6,&#92;&quot;Plant 6&#92;&quot;:0.0,&#92;&quot;Plant 7&#92;&quot;:-19970.6,&#92;&quot;Plant 8&#92;&quot;:-21261.6,&#92;&quot;Plant 9&#92;&quot;:-8211.4,&#92;&quot;Plant 10&#92;&quot;:-7846.1},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 7&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:19970.6,&#92;&quot;Plant 2&#92;&quot;:19970.6,&#92;&quot;Plant 3&#92;&quot;:19970.6,&#92;&quot;Plant 4&#92;&quot;:-150931.8,&#92;&quot;Plant 5&#92;&quot;:-157660.0,&#92;&quot;Plant 6&#92;&quot;:19970.6,&#92;&quot;Plant 7&#92;&quot;:0.0,&#92;&quot;Plant 8&#92;&quot;:-1291.0,&#92;&quot;Plant 9&#92;&quot;:11759.2,&#92;&quot;Plant 10&#92;&quot;:12124.5},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 8&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:21261.6,&#92;&quot;Plant 2&#92;&quot;:21261.6,&#92;&quot;Plant 3&#92;&quot;:21261.6,&#92;&quot;Plant 4&#92;&quot;:-149640.8,&#92;&quot;Plant 5&#92;&quot;:-156369.0,&#92;&quot;Plant 6&#92;&quot;:21261.6,&#92;&quot;Plant 7&#92;&quot;:1291.0,&#92;&quot;Plant 8&#92;&quot;:0.0,&#92;&quot;Plant 9&#92;&quot;:13050.1,&#92;&quot;Plant 10&#92;&quot;:13415.5},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 9&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:8211.4,&#92;&quot;Plant 2&#92;&quot;:8211.4,&#92;&quot;Plant 3&#92;&quot;:8211.4,&#92;&quot;Plant 4&#92;&quot;:-162691.0,&#92;&quot;Plant 5&#92;&quot;:-169419.2,&#92;&quot;Plant 6&#92;&quot;:8211.4,&#92;&quot;Plant 7&#92;&quot;:-11759.2,&#92;&quot;Plant 8&#92;&quot;:-13050.1,&#92;&quot;Plant 9&#92;&quot;:0.0,&#92;&quot;Plant 10&#92;&quot;:365.3},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 10&#92;&quot;,&#92;&quot;Plant 1&#92;&quot;:7846.1,&#92;&quot;Plant 2&#92;&quot;:7846.1,&#92;&quot;Plant 3&#92;&quot;:7846.1,&#92;&quot;Plant 4&#92;&quot;:-163056.3,&#92;&quot;Plant 5&#92;&quot;:-169784.5,&#92;&quot;Plant 6&#92;&quot;:7846.1,&#92;&quot;Plant 7&#92;&quot;:-12124.5,&#92;&quot;Plant 8&#92;&quot;:-13415.5,&#92;&quot;Plant 9&#92;&quot;:-365.3,&#92;&quot;Plant 10&#92;&quot;:0.0}&#93;&quot;' data-total-rows='10' data-total-columns='10' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Plant 1&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 2&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 3&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 4&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 5&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 6&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 7&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 8&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 9&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;Plant 10&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Plant&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></div></span>"
           }
         }
       ],
       "console": []
     },
     {
-      "id": "ecfG",
-      "code_hash": "6431e95ef9a315e161483195ae6a8688",
-      "outputs": [],
-      "console": []
-    },
-    {
       "id": "ZBYS",
-      "code_hash": "14bdeb08ec28ef9bdc2fc4a837293fcb",
+      "code_hash": "6431e95ef9a315e161483195ae6a8688",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">We see that Power plant 5 is on average the largest polluter, but to determine if this power plant causes the largest expected emissions we have to calculate confidence intervals for each difference:</span>\n<span class=\"paragraph\"><marimo-ui-element object-id='ZBYS-0' random-id='33994613-89e3-49ee-835d-b155b2d90a0d'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 1&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:177630.6,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:133989.6,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:221271.6},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 2&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:177630.6,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:133989.6,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:221271.6},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 3&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:177630.6,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:133989.6,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:221271.6},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 4&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:6728.2,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:-27342.2,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:40798.6},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 6&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:177630.6,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:133989.6,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:221271.6},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 7&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:157660.0,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:118726.2,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:196593.9},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 8&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:156369.0,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:115975.8,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:196762.3},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 9&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:169419.2,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:127513.5,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:211324.9},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 10&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:169784.5,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:127682.8,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:211886.2}&#93;&quot;' data-total-rows='9' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Mean difference &#91;kg/h&#93;&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;95% lower &#91;kg/h&#93;&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;95% upper &#91;kg/h&#93;&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Plant&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></span>\n<span class=\"paragraph\">We see that the confidence interval for Plant 4 includes 0, this means that we <strong>can not determine which power plant that causes the largest expected emissions.</strong></span></span>"
+            "text/plain": ""
           }
         }
       ],
@@ -233,6 +290,19 @@
     },
     {
       "id": "aLJB",
+      "code_hash": "14bdeb08ec28ef9bdc2fc4a837293fcb",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">We see that Power plant 5 is on average the largest polluter, but to determine if this power plant causes the largest expected emissions we have to calculate confidence intervals for each difference:</span>\n<span class=\"paragraph\"><marimo-ui-element object-id='aLJB-0' random-id='84e35fa9-5845-97d3-a495-bfffa4091214'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 1&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:177630.6,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:133989.6,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:221271.6},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 2&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:177630.6,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:133989.6,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:221271.6},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 3&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:177630.6,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:133989.6,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:221271.6},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 4&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:6728.2,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:-27342.2,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:40798.6},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 6&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:177630.6,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:133989.6,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:221271.6},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 7&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:157660.0,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:118726.2,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:196593.9},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 8&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:156369.0,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:115975.8,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:196762.3},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 9&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:169419.2,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:127513.5,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:211324.9},{&#92;&quot;Plant&#92;&quot;:&#92;&quot;Plant 10&#92;&quot;,&#92;&quot;Mean difference &#91;kg/h&#93;&#92;&quot;:169784.5,&#92;&quot;95% lower &#91;kg/h&#93;&#92;&quot;:127682.8,&#92;&quot;95% upper &#91;kg/h&#93;&#92;&quot;:211886.2}&#93;&quot;' data-total-rows='9' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='&#91;&#91;&quot;Mean difference &#91;kg/h&#93;&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;95% lower &#91;kg/h&#93;&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;95% upper &#91;kg/h&#93;&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#91;&quot;Plant&quot;,&#91;&quot;string&quot;,&quot;str&quot;&#93;&#93;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element></span>\n<span class=\"paragraph\">We see that the confidence interval for Plant 4 includes 0, this means that we <strong>can not determine which power plant that causes the largest expected emissions.</strong></span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "nHfw",
       "code_hash": "c6d23a4bb33cf8548753949ab283c221",
       "outputs": [
         {
